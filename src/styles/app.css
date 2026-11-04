@@ -274,6 +274,17 @@ code {
 .br-sm {
   display: none;
 }
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
 
 /* ---------- buttons ---------- */
 
@@ -731,7 +742,7 @@ code {
   right: 0;
   bottom: 0;
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(5, 1fr);
   padding: 6px 8px calc(6px + env(safe-area-inset-bottom));
   background: color-mix(in oklab, var(--paper) 86%, transparent);
   backdrop-filter: saturate(1.4) blur(18px);
@@ -3093,6 +3104,75 @@ code {
   text-align: center;
 }
 
+/* ---------- Reading room ---------- */
+
+.reading-page,
+.reader-page { --reading-cream: #f4efe5; --reading-muted: rgba(244, 239, 229, 0.58); color: var(--reading-cream); }
+.reading-page::before,
+.reader-page::before { content: ""; position: fixed; inset: var(--top) 0 0; z-index: -1; background: radial-gradient(circle at 12% 18%, rgba(130, 172, 255, 0.12), transparent 24%), radial-gradient(circle at 82% 48%, rgba(178, 116, 255, 0.1), transparent 28%), #090d1d; }
+.reading-hero { position: relative; min-height: 320px; display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 40px; padding: clamp(42px, 7vw, 78px); overflow: hidden; border: 1px solid rgba(169, 190, 240, 0.14); border-radius: 36px; background: linear-gradient(110deg, rgba(18, 28, 58, 0.96), rgba(27, 21, 57, 0.82)); }
+.reading-hero::after { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0.6; background-image: radial-gradient(circle, rgba(222, 231, 255, 0.7) 0 1px, transparent 1.6px); background-size: 73px 67px; mask-image: linear-gradient(90deg, transparent 20%, #000); }
+.reading-hero > * { position: relative; z-index: 1; }
+.reading-hero .eyebrow,
+.reading-bookcase .eyebrow { color: #e4b76e; }
+.reading-hero h1 { margin: 16px 0 18px; font: 650 clamp(40px, 6.5vw, 76px) / 1.04 var(--serif); letter-spacing: -0.045em; }
+.reading-hero p:last-child { max-width: 56ch; color: var(--reading-muted); line-height: 1.75; }
+.reading-hero > svg { width: clamp(110px, 15vw, 180px); height: auto; color: rgba(224, 205, 255, 0.32); stroke-width: 0.8; }
+.reading-next { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin: 28px 0 76px; padding: 34px 40px; border: 1px solid rgba(244, 239, 229, 0.1); border-radius: 28px; background: rgba(15, 21, 43, 0.75); }
+.reading-next small,
+.reading-heading small { color: var(--reading-muted); }
+.reading-next h2 { margin: 10px 0 8px; font: 650 clamp(25px, 3.6vw, 38px) var(--serif); }
+.reading-next p,
+.reading-card p { color: var(--reading-muted); }
+.reading-next button { flex: none; width: 64px; height: 64px; display: grid; place-items: center; border-radius: 50%; background: var(--reading-cream); color: #0d1223; transition: transform 0.25s var(--spring); }
+.reading-next button:hover { transform: translateX(4px); }
+.reading-heading { display: flex; align-items: end; justify-content: space-between; gap: 24px; margin-bottom: 24px; }
+.reading-heading h2 { margin-top: 8px; font: 650 32px var(--serif); }
+.reading-levels { display: flex; gap: 6px; padding: 5px; border-radius: 999px; background: rgba(255, 255, 255, 0.05); }
+.reading-levels button { min-width: 64px; padding: 10px 16px; border-radius: 999px; color: var(--reading-muted); }
+.reading-levels button.is-on { background: var(--reading-cream); color: #0d1223; font-weight: 700; }
+.reading-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.reading-card { min-height: 230px; padding: 28px; border: 1px solid rgba(244, 239, 229, 0.1); border-radius: 28px; background: rgba(15, 21, 43, 0.72); text-align: left; transition: transform 0.25s var(--spring), border-color 0.2s, background 0.2s; }
+.reading-card:hover { transform: translateY(-4px); border-color: rgba(183, 198, 255, 0.28); background: rgba(20, 28, 57, 0.9); }
+.reading-card > span,
+.reader-page > header > span { display: inline-flex; padding: 6px 10px; border-radius: 999px; background: rgba(139, 170, 232, 0.14); color: #b9cdf8; font: 700 12px var(--mono); }
+.reading-card h3 { margin: 42px 0 8px; font: 650 24px/1.2 var(--serif); }
+.reading-card small { display: block; margin-top: 24px; color: rgba(244, 239, 229, 0.38); }
+.reading-bookcase { display: grid; grid-template-columns: 220px 1fr; gap: 48px; align-items: center; margin-top: 96px; padding: 48px; border: 1px solid rgba(244, 239, 229, 0.11); border-radius: 34px; background: linear-gradient(125deg, rgba(28, 36, 67, 0.92), rgba(36, 24, 57, 0.78)); }
+.little-prince-cover { aspect-ratio: 3 / 4; display: grid; place-content: center; justify-items: center; gap: 18px; border-radius: 8px 18px 18px 8px; color: #18203d; background: linear-gradient(145deg, #f4d992, #a9c8dd); box-shadow: 18px 24px 45px rgba(0, 0, 0, 0.3), inset 7px 0 rgba(255, 255, 255, 0.25); text-align: center; }
+.little-prince-cover span { font-size: 40px; }
+.little-prince-cover b { font: 800 22px/1.12 var(--serif); letter-spacing: 0.1em; }
+.reading-bookcase h2 { margin: 12px 0 8px; font: 650 clamp(36px, 5vw, 58px) var(--serif); }
+.reading-rights { max-width: 66ch; margin: 20px 0 28px; color: var(--reading-muted); line-height: 1.7; }
+.reading-bookcase .btn-primary { background: var(--reading-cream); color: #0d1223; }
+.reader-page { max-width: 900px; padding-top: 60px; }
+.reader-back { display: inline-flex; align-items: center; gap: 8px; color: var(--reading-muted); }
+.reader-page > header { padding: 72px 0 54px; border-bottom: 1px solid rgba(244, 239, 229, 0.12); }
+.reader-page > header h1 { margin: 22px 0 10px; font: 650 clamp(44px, 8vw, 78px) / 1.05 var(--serif); }
+.reader-page > header p { color: var(--reading-muted); }
+.reader-copy { padding: 54px 0 24px; }
+.reader-copy section { margin-bottom: 38px; }
+.reader-copy section p:first-child { font: 520 clamp(23px, 3.2vw, 31px) / 1.7 var(--serif); }
+.reader-copy section p:last-child { margin-top: 12px; color: var(--reading-muted); font-size: 16px; line-height: 1.8; }
+.reader-practice { display: grid; grid-template-columns: auto 1fr auto; gap: 18px; align-items: center; margin: 40px 0; padding: 24px; border-radius: 24px; background: rgba(139, 170, 232, 0.11); }
+.reader-practice p { margin-top: 5px; color: var(--reading-muted); }
+.reader-next { width: 100%; display: flex; justify-content: space-between; align-items: center; padding: 24px 28px; border: 1px solid rgba(244, 239, 229, 0.12); border-radius: 22px; text-align: left; }
+@media (max-width: 760px) {
+  .reading-hero { min-height: 360px; grid-template-columns: 1fr; padding: 34px 26px; }
+  .reading-hero > svg { position: absolute; right: 20px; bottom: 18px; opacity: 0.45; }
+  .reading-next { padding: 26px; margin-bottom: 56px; }
+  .reading-heading { display: grid; }
+  .reading-levels { width: 100%; }
+  .reading-levels button { flex: 1; min-width: 0; padding-inline: 10px; }
+  .reading-grid { grid-template-columns: 1fr; }
+  .reading-card { min-height: 190px; }
+  .reading-bookcase { grid-template-columns: 120px 1fr; gap: 24px; padding: 26px; }
+}
+@media (max-width: 480px) {
+  .reading-bookcase { grid-template-columns: 1fr; }
+  .little-prince-cover { width: 150px; }
+}
+
 /* ---------- Dage ---------- */
 
 .dage-page {
@@ -3145,19 +3225,17 @@ code {
   font: 700 12px/1 var(--mono);
   letter-spacing: 0.48em;
 }
-.dage-particle-name {
-  margin: 0;
-  color: transparent;
-  font: 900 clamp(130px, 28vw, 390px) / 0.78 "Songti SC", "STSong", serif;
-  letter-spacing: -0.08em;
-  background:
-    radial-gradient(circle, #d8e9ff 0 1.5px, transparent 2px) 0 0 / 7px 7px,
-    radial-gradient(circle, #c8a6ff 0 1px, transparent 1.8px) 3px 4px / 9px 9px,
-    linear-gradient(105deg, #74b9ff 10%, #b9d9ff 44%, #c184ff 78%, #ead7ff 100%);
-  background-clip: text;
-  -webkit-background-clip: text;
-  filter: drop-shadow(0 0 16px rgba(117, 166, 255, 0.28)) drop-shadow(0 0 28px rgba(181, 112, 255, 0.18));
+.dage-particle-stage {
+  display: block;
+  width: min(1180px, 94vw);
+  height: min(52vh, 520px);
+  min-height: 300px;
+  margin: clamp(-20px, -2vh, 0px) auto -16px;
+  overflow: visible;
+  cursor: crosshair;
 }
+.dage-particle-stage .dage-orbit { transform-origin: 826px 258px; transition: transform 0.8s var(--spring); }
+.dage-particle-stage:hover .dage-orbit { transform: scale(1.04) rotate(3deg); }
 .dage-intro {
   display: grid;
   gap: 8px;
@@ -3379,10 +3457,10 @@ code {
     font-size: 9px;
     letter-spacing: 0.25em;
   }
-  .dage-particle-name {
-    font-size: clamp(108px, 37vw, 145px);
-    white-space: nowrap;
-    letter-spacing: -0.12em;
+  .dage-particle-stage {
+    width: 100vw;
+    height: 42vh;
+    min-height: 280px;
   }
   .dage-shift,
   .dage-principles,

@@ -1,4 +1,5 @@
 import { ArrowDown, ArrowRight, Brain, Compass, Database, Sparkles } from "lucide-react";
+import { DageParticleHero } from "../ui/DageParticleHero";
 
 const scenes = [
   ["预习", "先自己读和标记，再带着具体卡点问 AI，最后关掉 AI 讲一遍。"],
@@ -15,9 +16,10 @@ export function Dage() {
       <section className="dage-hero" aria-labelledby="dage-title">
         <div className="dage-stars" aria-hidden="true" />
         <p className="dage-code">DAGE · AI SELF-LEARNING COACH</p>
-        <h1 id="dage-title" className="dage-particle-name">
+        <h1 id="dage-title" className="sr-only">
           达哥
         </h1>
+        <DageParticleHero />
         <div className="dage-intro">
           <strong>我是达哥。</strong>
           <span>带孩子用 AI 自学</span>

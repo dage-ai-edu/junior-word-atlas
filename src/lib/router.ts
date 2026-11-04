@@ -6,6 +6,7 @@ export type Route =
   | { page: "atlas"; topic?: string; level?: string; q?: string; view?: string }
   | { page: "learn" }
   | { page: "practice" }
+  | { page: "read"; level?: string; article?: string }
   | { page: "me" }
   | { page: "dage" }
   | { page: "about" };
@@ -26,6 +27,7 @@ function parse(hash: string): Location {
     route = { page: "atlas", topic: params.get("topic") || undefined, level: params.get("level") || undefined, q: params.get("q") || undefined, view: params.get("view") || undefined };
   else if (seg[0] === "learn") route = { page: "learn" };
   else if (seg[0] === "practice") route = { page: "practice" };
+  else if (seg[0] === "read") route = { page: "read", level: params.get("level") || undefined, article: params.get("article") || undefined };
   else if (seg[0] === "me") route = { page: "me" };
   else if (seg[0] === "dage") route = { page: "dage" };
   else if (seg[0] === "about") route = { page: "about" };
@@ -40,6 +42,10 @@ export function href(route: Route, word?: string | null) {
     if (route.level) params.set("level", route.level);
     if (route.q) params.set("q", route.q);
     if (route.view) params.set("view", route.view);
+  }
+  if (route.page === "read") {
+    if (route.level) params.set("level", route.level);
+    if (route.article) params.set("article", route.article);
   }
   if (word) params.set("w", word);
   const q = params.toString();
