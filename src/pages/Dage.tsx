@@ -1,5 +1,7 @@
-import { ArrowDown, ArrowRight, Brain, Compass, Database, Sparkles } from "lucide-react";
+import { ArrowDown, ArrowRight, Brain, Compass, Database, MessageCircle, Sparkles } from "lucide-react";
 import { DageParticleHero } from "../ui/DageParticleHero";
+
+const BRAND = `${import.meta.env.BASE_URL}brand`;
 
 const scenes = [
   ["预习", "先自己读和标记，再带着具体卡点问 AI，最后关掉 AI 讲一遍。"],
@@ -92,6 +94,18 @@ export function Dage() {
             <div><Database /><b>证据留下</b><span>自己的学习资产持续累积</span></div>
             <div><Sparkles /><b>逐步退出</b><span>示范 → 提示 → 验收 → 不在场</span></div>
           </div>
+        </section>
+
+        <section className="dage-contact" id="dage-wechat">
+          <div>
+            <p className="eyebrow">联系达哥</p>
+            <h2>一起带孩子，<br />把 AI 真正用来学习。</h2>
+            <p>如果你也在陪孩子探索 AI 自学，可以扫码添加达哥微信。备注“词光”，方便我知道你从这里来。</p>
+            <span><MessageCircle /> 微信扫码添加达哥</span>
+          </div>
+          <figure>
+            <img src={`${BRAND}/dage-wechat.jpg`} alt="达哥微信二维码" loading="lazy" />
+          </figure>
         </section>
 
         <blockquote className="dage-finale">

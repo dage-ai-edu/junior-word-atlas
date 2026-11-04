@@ -163,7 +163,7 @@ function Shell({ privateAvailable }: { privateAvailable: boolean }) {
         {route.page === "atlas" && <AtlasPage route={route} />}
         {route.page === "learn" && <Learn />}
         {route.page === "practice" && <Practice />}
-        {route.page === "read" && <Reading route={route} />}
+        {route.page === "read" && <Reading />}
         {route.page === "me" && <Me privateAvailable={privateAvailable} />}
         {route.page === "dage" && <Dage />}
         {route.page === "about" && <About />}

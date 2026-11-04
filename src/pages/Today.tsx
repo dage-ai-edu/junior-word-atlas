@@ -74,7 +74,8 @@ export function Today() {
 
   const learned = Object.keys(progress.cards).length;
   const mastered = masteredCount(progress);
-  const teaser = (active ? active.newIds : plan.fresh).slice(0, 5).map((id) => atlas.byId.get(id)!).filter(Boolean);
+  const teaserIds = active ? [...active.newIds, ...active.steps.map((step) => step.id)] : [...plan.fresh, ...plan.due];
+  const teaser = [...new Set(teaserIds)].slice(0, 5).map((id) => atlas.byId.get(id)!).filter(Boolean);
 
   return (
     <div className="page today">
@@ -126,9 +127,15 @@ export function Today() {
               {teaser.map((w, i) => (
                 <Illustration key={w.id} src={atlas.img(w, "thumb")} word={w.word} topic={w.topic} className={`teaser-${i}`} />
               ))}
-              <span>今天会遇见它们</span>
+              <span>{plan.fresh.length ? "今日新词" : plan.due.length ? "今日复习" : "今天点亮的词"}</span>
             </div>
           )}
+          <dl className="journey-facts" aria-label="今日学习概览">
+            <div><dt>今日完成</dt><dd>{doneToday}</dd></div>
+            <div><dt>每日新词</dt><dd>{settings.dailyNew}</dd></div>
+            <div><dt>连续学习</dt><dd>{streak} 天</dd></div>
+            <div><dt>累计点亮</dt><dd>{learned.toLocaleString()}</dd></div>
+          </dl>
           <div className="journey-actions">
             {active || total > 0 ? (
               <button className="btn btn-primary btn-xl" onClick={() => start()}>
