@@ -113,6 +113,12 @@ export function AtlasPage({
           <input
             value={q}
             onChange={(e) => setQ(e.target.value)}
+            onKeyDown={(e) => {
+              if (e.key === "Enter" && list[0]) {
+                e.preventDefault();
+                openWord(list[0].id);
+              }
+            }}
             placeholder="搜索单词或中文释义"
             spellCheck={false}
             autoComplete="off"
@@ -189,7 +195,11 @@ export function AtlasPage({
           )}
           <span className="result-count">
             {view === "galaxy"
-              ? "搜索一个词，星图会带你飞过去"
+              ? q.trim()
+                ? list[0]
+                  ? `找到 ${list[0].word} · 星图已定位，按回车打开`
+                  : `当前词库未收录「${q.trim()}」`
+                : "搜索一个词，星图会带你飞过去"
               : `${list.length.toLocaleString()} 个结果`}
           </span>
           {view !== "galaxy" && (

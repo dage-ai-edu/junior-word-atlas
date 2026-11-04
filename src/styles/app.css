@@ -3713,14 +3713,24 @@ a:hover .mark-needle,
   pointer-events: none;
 }
 .splash-tag {
+  max-width: 92vw;
   font: 600 clamp(20px, 3vw, 30px) / 1.2 "Songti SC", "STSong", "Noto Serif SC", serif;
-  letter-spacing: 0.32em;
-  padding-left: 0.32em;
+  letter-spacing: 0.16em;
+  padding-left: 0.16em;
   opacity: 0;
   transform: translateY(10px);
   filter: blur(6px);
   transition: opacity 1.2s var(--ease), transform 1.2s var(--ease), filter 1.2s var(--ease), letter-spacing 1.6s var(--ease);
   text-shadow: 0 0 30px rgba(255, 214, 150, 0.35);
+}
+@media (max-width: 640px) {
+  .splash-tag {
+    max-width: 88vw;
+    font-size: 18px;
+    line-height: 1.55;
+    letter-spacing: 0.1em;
+    padding-left: 0.1em;
+  }
 }
 .splash-hint {
   display: inline-flex;

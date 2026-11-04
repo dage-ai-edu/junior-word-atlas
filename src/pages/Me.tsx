@@ -1,8 +1,9 @@
-import { Download, RotateCcw, Upload } from "lucide-react";
+import { Download, FileDown, RotateCcw, Upload } from "lucide-react";
 import { useMemo, useRef } from "react";
 import { useAtlas } from "../atlas/context";
 import { TEXTBOOK_STAGES } from "../atlas/stages";
 import { isMastered } from "../store/srs";
+import { printAtlasPdf } from "../lib/printAtlas";
 import { dayKey, exportBackup, importBackup, resetProgress, store, useStore, type Settings } from "../store/store";
 import { toast } from "../ui/Toast";
 import { streakOf } from "./Today";
@@ -54,6 +55,10 @@ export function Me({ privateAvailable }: { privateAvailable: boolean }) {
     toast(r.ok ? `已恢复 ${r.cards} 个词的记忆` : r.error, r.ok ? "ok" : "warn");
   };
   const maxF = Math.max(1, ...stats.forecast);
+  const learnedWords = useMemo(
+    () => atlas.words.filter((word) => !!progress.cards[word.id]),
+    [atlas, progress.cards],
+  );
 
   return (
     <div className="page me">
@@ -205,6 +210,20 @@ export function Me({ privateAvailable }: { privateAvailable: boolean }) {
           <p className="muted">进度只存在这台设备的浏览器里：没有账号，没有服务器。换设备时，导出备份再导入即可。</p>
           {saveError && <p className="warn-text">浏览器拒绝保存（可能是隐私模式或空间已满）。请尽快导出备份。</p>}
           <div className="data-actions">
+            <button
+              className="btn btn-primary"
+              onClick={() =>
+                printAtlasPdf(atlas, learnedWords, {
+                  query: "",
+                  status: "learned",
+                  statusLabel: "已学词汇",
+                })
+              }
+              disabled={learnedWords.length === 0}
+              title={learnedWords.length ? `导出 ${learnedWords.length} 个已学词汇` : "学习单词后即可导出"}
+            >
+              <FileDown size={18} /> 导出已学词汇 PDF
+            </button>
             <button className="btn btn-ghost" onClick={download}>
               <Download size={18} /> 导出备份
             </button>
