@@ -12,6 +12,7 @@ import { Me } from "./pages/Me";
 import { Onboarding } from "./pages/Onboarding";
 import { Practice } from "./pages/Practice";
 import { Today } from "./pages/Today";
+import { Dage } from "./pages/Dage";
 import { cue } from "./lib/sound";
 import { store, useStore } from "./store/store";
 import { EntryView } from "./ui/EntryView";
@@ -135,6 +136,9 @@ function Shell({ privateAvailable }: { privateAvailable: boolean }) {
               </a>
             ))}
           </nav>
+          <a className={`author-link ${route.page === "dage" ? "is-on" : ""}`} href="#/dage" aria-current={route.page === "dage" ? "page" : undefined}>
+            <span>by </span>达哥 ↗
+          </a>
           <div className="topbar-tools">
             <button className="search-pill" onClick={() => setPalette(true)} aria-label="搜索单词">
               <Search size={17} />
@@ -158,6 +162,7 @@ function Shell({ privateAvailable }: { privateAvailable: boolean }) {
         {route.page === "learn" && <Learn />}
         {route.page === "practice" && <Practice />}
         {route.page === "me" && <Me privateAvailable={privateAvailable} />}
+        {route.page === "dage" && <Dage />}
         {route.page === "about" && <About />}
       </main>
 
@@ -187,7 +192,7 @@ function Shell({ privateAvailable }: { privateAvailable: boolean }) {
 
       <WordSheet id={word} />
       <Palette open={palette} onClose={() => setPalette(false)} />
-      {!onboarded && route.page !== "about" && !splash && <Onboarding />}
+      {!onboarded && route.page !== "about" && route.page !== "dage" && !splash && <Onboarding />}
       {splash && <Splash onDone={() => setSplash(false)} />}
       <Toasts />
       <AmbienceController />

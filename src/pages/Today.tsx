@@ -86,7 +86,7 @@ export function Today() {
       </header>
 
       <section className={`journey ${total === 0 && !active ? "is-clear" : ""}`}>
-        <img className="journey-art" src={`${BRAND}/hero.webp`} alt="" fetchPriority="high" />
+        <img className="journey-art" src={`${BRAND}/today-dage-v2.jpg`} alt="夜空下，孩子在灯边安静读书" fetchPriority="high" />
         <div className="journey-body">
           {active ? (
             <>

@@ -1,4 +1,4 @@
-import { Headphones, Keyboard, RotateCcw, Type } from "lucide-react";
+import { ArrowRight, Headphones, Keyboard, RotateCcw, Type } from "lucide-react";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { prefetch, useAtlas } from "../atlas/context";
 import type { Entry } from "../atlas/types";
@@ -146,10 +146,10 @@ function TypingRound({ mode, entries, onExit, onAgain }: { mode: Mode; entries: 
     if (clean(next).length >= clean(target).length && same(next.trimEnd(), target)) finishItem(next);
   };
 
-  const finishItem = (final: string) => {
+  const finishItem = (final: string, skipped = false) => {
     const ms = started.current ? performance.now() - started.current : 0;
-    const accepted = correctCharacterCount(final, target);
-    if (settings.sfx) void cue("correct");
+    const accepted = skipped ? 0 : correctCharacterCount(final, target);
+    if (settings.sfx) void cue(skipped ? "wrong" : "correct");
     const t = totalsRef.current;
     const nt = { ...t, accepted: t.accepted + accepted, ms: t.ms + ms };
     totalsRef.current = nt;
@@ -164,6 +164,11 @@ function TypingRound({ mode, entries, onExit, onAgain }: { mode: Mode; entries: 
   const m = typingMetrics(totals.correct, totals.typed, totals.accepted, totals.ms);
   const chars = Array.from(target);
   const typed = Array.from(value);
+  const clearInput = () => {
+    setValue("");
+    started.current = null;
+    requestAnimationFrame(() => input.current?.focus());
+  };
 
   if (done)
     return (
@@ -244,8 +249,16 @@ function TypingRound({ mode, entries, onExit, onAgain }: { mode: Mode; entries: 
           aria-label="在这里输入"
         />
         <p className="muted typing-help">
-          {mode === "dictation" ? "听不清可以点「再听一遍」。" : "直接开始输入，全部正确后自动进入下一项。"} 第 {i + 1}/{entries.length} 项
+          {mode === "dictation" ? "听不清可以点「再听一遍」。" : "输错可以退格修改，也可以清空重输。"} 第 {i + 1}/{entries.length} 项
         </p>
+        <div className="typing-actions">
+          <button type="button" className="btn btn-ghost" onClick={clearInput} disabled={!value}>
+            <RotateCcw size={16} /> 清空重输
+          </button>
+          <button type="button" className="btn btn-ghost" onClick={() => finishItem(value, true)}>
+            跳过当前项 <ArrowRight size={16} />
+          </button>
+        </div>
       </section>
     </div>
   );
