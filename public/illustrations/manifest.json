@@ -1,0 +1,2522 @@
+[
+  {
+    "number": 1,
+    "id": "high-aboard",
+    "word": "aboard",
+    "meaning": "上（船、飞机、公共汽车等",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-aboard.webp",
+    "sha256": "c92875ef4699e9528f34b8e5bd65a87b1b6b1bcb181e601d8b303395420342f5"
+  },
+  {
+    "number": 2,
+    "id": "high-absorb",
+    "word": "absorb",
+    "meaning": "吸引全部注意力；吸收",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-absorb.webp",
+    "sha256": "46404369df5296962dec87476f1bd0641e8c675544d6e2be11bdd91d872df259"
+  },
+  {
+    "number": 3,
+    "id": "high-absorbed",
+    "word": "absorbed",
+    "meaning": "被……吸引住；专心致志",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-absorbed.webp",
+    "sha256": "8105e49afbb7bacaa80366a5fb45eb3b61fe26fcea89faf858823dde7aae25fc"
+  },
+  {
+    "number": 4,
+    "id": "high-abuse",
+    "word": "abuse",
+    "meaning": "滥用；虐待；辱骂；滥用；虐待；辱骂",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-abuse.webp",
+    "sha256": "5907c358633f0be7db0f728ab96a46b2ba252ed9f7a5cbc5e38db112428e2612"
+  },
+  {
+    "number": 5,
+    "id": "high-accuse",
+    "word": "accuse",
+    "meaning": "控告；控诉；谴责",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-accuse.webp",
+    "sha256": "41091efe4e12798322fdac628f81542bb549318b5af3e7c88e7e55fd9e8a6984"
+  },
+  {
+    "number": 6,
+    "id": "high-acknowledge",
+    "word": "acknowledge",
+    "meaning": "承认（属实、权威等）；（公开）感谢",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-acknowledge.webp",
+    "sha256": "e6f547a014b27c8c6a93a42581762fd5caa5317e41e664974367e4e0f2d5f4e9"
+  },
+  {
+    "number": 7,
+    "id": "high-addict",
+    "word": "addict",
+    "meaning": "对…入迷的人；吸毒成瘾的人",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-addict.webp",
+    "sha256": "d509e78c755a7aa01c7c9317a1e06a3a2494f73f0bb14bdabe1be65fbf889bb7"
+  },
+  {
+    "number": 8,
+    "id": "high-addicted",
+    "word": "addicted",
+    "meaning": "有癮的；上瘾的；入迷的（；对；很入迷",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-addicted.webp",
+    "sha256": "3666f6ec63d67484134ff2c858ade8b3faa7a3c286396216d833cbb1df0595ef"
+  },
+  {
+    "number": 9,
+    "id": "high-adjust",
+    "word": "adjust",
+    "meaning": "调整；调节；适应；（使）习惯",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-adjust.webp",
+    "sha256": "340b1c4341faae420687ea7b8dbd78fac7d2077715e9c795e505f75a5d7101a8"
+  },
+  {
+    "number": 10,
+    "id": "high-adorable",
+    "word": "adorable",
+    "meaning": "可爱的；讨人喜爱的",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-adorable.webp",
+    "sha256": "16c4ef267d671bb1eef60f6a6596b690b4c446cf2590c9cd24ca3889864ca639"
+  },
+  {
+    "number": 11,
+    "id": "high-aerospace",
+    "word": "aerospace",
+    "meaning": "航空航天工业",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-aerospace.webp",
+    "sha256": "62a3099ac984dde188718d1c50b87638cca43a86975c29380a60b39f0dfe37e4"
+  },
+  {
+    "number": 12,
+    "id": "high-agenda",
+    "word": "agenda",
+    "meaning": "议程表；议事日程",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-agenda.webp",
+    "sha256": "d39d91488f09ca47154ffc3b4fee7c82a44798cd69810cf991279bb5d0d5083d"
+  },
+  {
+    "number": 13,
+    "id": "high-aisha",
+    "word": "Aisha",
+    "meaning": "艾莎",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-aisha.webp",
+    "sha256": "66fcbee384bdedfc9f087b0224e0cda24aad0543445509372dfa325b85bce559"
+  },
+  {
+    "number": 14,
+    "id": "high-albania",
+    "word": "Albania",
+    "meaning": "阿尔巴尼亚(国家名)",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-albania.webp",
+    "sha256": "4dc1b965c7838a97fb0d1aa68587b8a5f9743a11c2e7dad9edb33f05415cb3cf"
+  },
+  {
+    "number": 15,
+    "id": "high-alberta",
+    "word": "Alberta",
+    "meaning": "艾伯塔省(加拿大省份)",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-alberta.webp",
+    "sha256": "379f8eee1f1354a6c8ec30c75257ff88667739a9abde4036034356eff3bd2ff4"
+  },
+  {
+    "number": 16,
+    "id": "high-amusement",
+    "word": "amusement",
+    "meaning": "娱乐（活动）；愉悦",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-amusement.webp",
+    "sha256": "ff0790b851b30b33daae5b05d5d829924c1c1e52122f9754e6ad5d41074c86b3"
+  },
+  {
+    "number": 17,
+    "id": "high-anglo-saxon",
+    "word": "Anglo-Saxon",
+    "meaning": "盎格鲁－撒克逊人",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-anglo-saxon.webp",
+    "sha256": "61d94adb8f7f67a2525eac1f91935400ce5b533fed7bba0cd450b3881550b809"
+  },
+  {
+    "number": 18,
+    "id": "high-animation",
+    "word": "animation",
+    "meaning": "电脑、录像）动画制作；动画片",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-animation.webp",
+    "sha256": "f0892ac07cc2298cd6f6ae1c2c4c05a67f7066d3db1730b8112daccae99e89d6"
+  },
+  {
+    "number": 19,
+    "id": "high-antelope",
+    "word": "antelope",
+    "meaning": "羚；羚类动物；藏羚羊",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-antelope.webp",
+    "sha256": "cd23eac6bba52db999b2a712ac4e812e0894107f95ce2c20b307c5df8a0bc219"
+  },
+  {
+    "number": 20,
+    "id": "high-anticipate",
+    "word": "anticipate",
+    "meaning": "预料；预见；期望",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-anticipate.webp",
+    "sha256": "66e69acdd4e527edfa9f9332f67e5dd2f8e1fcc07d43e31b9599e090cfce95d3"
+  },
+  {
+    "number": 21,
+    "id": "high-appeal",
+    "word": "appeal",
+    "meaning": "有吸引力；呼吁；恳求；上诉；吸引力；呼吁；上诉；请求(；有吸引力；有感染力；呼吁；上诉；打动",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-appeal.webp",
+    "sha256": "5b54416991e444494f76a74b63ea045b317f573504c3d12dfcb70955c2ac7e93"
+  },
+  {
+    "number": 22,
+    "id": "high-appliance",
+    "word": "appliance",
+    "meaning": "电器；器具",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-appliance.webp",
+    "sha256": "73225c013fb814d2d0b0964f7f88c3355dfc7a4c544e3f2404280048f5dd9ad1"
+  },
+  {
+    "number": 23,
+    "id": "high-arabic",
+    "word": "Arabic",
+    "meaning": "n.&a.阿拉伯语/文学(的)",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-arabic.webp",
+    "sha256": "b959d36ef1b81cd9fa3236c2771a65ced4e4563d51d2bc17948f01a30ddb099c"
+  },
+  {
+    "number": 24,
+    "id": "high-arched",
+    "word": "arched",
+    "meaning": "拱形的；弓形的",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-arched.webp",
+    "sha256": "b0397fc2a92a5af29bf1cb7f0c58cb00d8f59e98d9151428ff4e6293f098861a"
+  },
+  {
+    "number": 25,
+    "id": "high-arise",
+    "word": "arise",
+    "meaning": "起身；出现；由；引起；就我而言；依我看来（；据我所知",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-arise.webp",
+    "sha256": "1f352577349d4dc667a0f3bd5e4c701f483665dd14c53675e7b18426d987cc7e"
+  },
+  {
+    "number": 26,
+    "id": "high-aristotle",
+    "word": "Aristotle",
+    "meaning": "亚里土多德(古希腊哲学家)",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-aristotle.webp",
+    "sha256": "8a9288d6c686cad406bfb25fed824e0eac7edde043021c0a76429f1271544eb5"
+  },
+  {
+    "number": 27,
+    "id": "high-artemisinin",
+    "word": "artemisinin",
+    "meaning": "药；青蒿素",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-artemisinin.webp",
+    "sha256": "5c1f21f5a6fafda861a3527da08cfdd396cc96c9628b6863c6d81a95105b9e12"
+  },
+  {
+    "number": 28,
+    "id": "high-aspect",
+    "word": "aspect",
+    "meaning": "方面；层面",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-aspect.webp",
+    "sha256": "99b2fa3ff7bc1d94c7a8ed900166aba070d4dbec63b154e95eb03884b890346b"
+  },
+  {
+    "number": 29,
+    "id": "high-association",
+    "word": "association",
+    "meaning": "协会；关联",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-association.webp",
+    "sha256": "67303547b6a8b75fce93d4ace77ac6435a8df145254956bc753570e5d126b36c"
+  },
+  {
+    "number": 30,
+    "id": "high-autonomous",
+    "word": "autonomous",
+    "meaning": "自治的；有自治权的",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-autonomous.webp",
+    "sha256": "ed75a211b6fa6d83fcafff46f7c4d31b5b21a9ca0c764f53b0d5b1338cb8590a"
+  },
+  {
+    "number": 31,
+    "id": "high-award",
+    "word": "award",
+    "meaning": "授予；奖品",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-award.webp",
+    "sha256": "9be8378479d214fdffbbe4b1f4cbd8ff646f50f1e99519c84818292d01f32632"
+  },
+  {
+    "number": 32,
+    "id": "high-aware",
+    "word": "aware",
+    "meaning": "知道；发觉；有……意识的（；意识到；知道",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-aware.webp",
+    "sha256": "e9aa008610249b6bbe60e4601a4d1b8b9c2b341b01587e11937a4d65a91dde50"
+  },
+  {
+    "number": 33,
+    "id": "high-bad-tempered",
+    "word": "bad-tempered",
+    "meaning": "a.脾气坏的",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-bad-tempered.webp",
+    "sha256": "b2adc6a7cdec599bd3a4ed3c448e36ba65d6f62165f7099745d37ea64863f687"
+  },
+  {
+    "number": 34,
+    "id": "high-bagpipes",
+    "word": "bagpipes",
+    "meaning": "风笛",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-bagpipes.webp",
+    "sha256": "d273b9641deee90ce7a10118fb7499835011cd55eac1b6c593142ee8e117f626"
+  },
+  {
+    "number": 35,
+    "id": "high-banjo",
+    "word": "banjo",
+    "meaning": "班卓琴（乐器",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-banjo.webp",
+    "sha256": "14c09927d8a1ca24afa8bdb1eeb3544e7005cc356bfa014d70f5b73f422b34e7"
+  },
+  {
+    "number": 36,
+    "id": "high-barrier",
+    "word": "barrier",
+    "meaning": "隔阂；障碍",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-barrier.webp",
+    "sha256": "7b725c5951e86ea348b916f432e62845a541faa39678d8317f5dcfd79bc55eca"
+  },
+  {
+    "number": 37,
+    "id": "high-based",
+    "word": "based",
+    "meaning": "以（某事）为基础的；以；为重要部分（或特征；的",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-based.webp",
+    "sha256": "d143ebcda6f614092aef5b20c5b796b720f8a673d4d5cad541ff3bb6b286da9f"
+  },
+  {
+    "number": 38,
+    "id": "high-bc",
+    "word": "BC",
+    "meaning": "abbr.公元前",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-bc.webp",
+    "sha256": "1a05a95501e54ef1442b0d73be961e1f5a1592f7c2c5ac220cc01d39f2943516"
+  },
+  {
+    "number": 39,
+    "id": "high-bce",
+    "word": "BCE",
+    "meaning": "公元前",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-bce.webp",
+    "sha256": "40cdef647f0ed2946cd6ac8bbdaf36b8a06a973b0fbe2b0f42338dff3fa41e55"
+  },
+  {
+    "number": 40,
+    "id": "high-beer",
+    "word": "beer",
+    "meaning": "一杯）啤酒",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-beer.webp",
+    "sha256": "07bc5cb6e994179328c08aac6271790c820fed6969182267a5be65093d279a76"
+  },
+  {
+    "number": 41,
+    "id": "high-beg",
+    "word": "beg",
+    "meaning": "恳求；祈求：哀求",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-beg.webp",
+    "sha256": "58da8bfb30fa36347fe92f323c47fc4aef4ee36c49a3f8812d2c6efbe34f9542"
+  },
+  {
+    "number": 42,
+    "id": "high-behold",
+    "word": "behold",
+    "meaning": "看；看见",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-behold.webp",
+    "sha256": "d0b72892314e3bda6c9795fc60f40229f312a08020c20cd266a5028c32d3f789"
+  },
+  {
+    "number": 43,
+    "id": "high-belongings",
+    "word": "belongings",
+    "meaning": "财物；动产",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-belongings.webp",
+    "sha256": "2ce89fc05d240449604280e109ca49b8e5e08120f1d614072efd15eb31791487"
+  },
+  {
+    "number": 44,
+    "id": "high-binoculars",
+    "word": "binoculars",
+    "meaning": "n.双筒望远镜",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-binoculars.webp",
+    "sha256": "9d870a58593feee09735b11b5045c346b5f63286151fe342d8265e68047c4090"
+  },
+  {
+    "number": 45,
+    "id": "high-birmingham",
+    "word": "Birmingham",
+    "meaning": "伯明翰(英国城市)",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-birmingham.webp",
+    "sha256": "7ad0690feaccc832619f39cc566845d325769817ff253c8eda886d72f15a46c4"
+  },
+  {
+    "number": 46,
+    "id": "high-bleeding",
+    "word": "bleeding",
+    "meaning": "流血；失血",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-bleeding.webp",
+    "sha256": "b1a59ef1130263ae3c0fe529f7902e4f8a32b4b278fe473ee21638fa8e3f4b92"
+  },
+  {
+    "number": 47,
+    "id": "high-blister",
+    "word": "blister",
+    "meaning": "皮肤上因摩擦、烫伤等引起的）水疱；（金属等表面的）气泡、水泡",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-blister.webp",
+    "sha256": "4c856ce1db61aba2dbe5648f833f2b37a315bba2b66fc2b4cf2332bd47a50f6a"
+  },
+  {
+    "number": 48,
+    "id": "high-blogger",
+    "word": "blogger",
+    "meaning": "博客作者；博主",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-blogger.webp",
+    "sha256": "a59866d65d0fcd90a968c2ec9ab59e8f81cbf7fb6114faab127c0c20bf2ec3cd"
+  },
+  {
+    "number": 49,
+    "id": "high-blurred",
+    "word": "blurred",
+    "meaning": "模糊不清的；难以区分的",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-blurred.webp",
+    "sha256": "87453ee33cceaa2964856b554fed0ee9c14dec1136bb93c1015e730f30fc8aa8"
+  },
+  {
+    "number": 50,
+    "id": "high-bonus",
+    "word": "bonus",
+    "meaning": "意外收获；奖金；红利",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-bonus.webp",
+    "sha256": "ba694f0fa47ff5eac8545707fe5355a0d4b81c96d12501d1602a20a96a38514c"
+  },
+  {
+    "number": 51,
+    "id": "high-botanical",
+    "word": "botanical",
+    "meaning": "植物学的",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-botanical.webp",
+    "sha256": "aadfafbcda1db85d367a858aa45cabaec6af2b00cc45962b5702c1a95106861b"
+  },
+  {
+    "number": 52,
+    "id": "high-boxing",
+    "word": "boxing",
+    "meaning": "拳击（运动",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-boxing.webp",
+    "sha256": "3b5f6069d9d6f192756a2d055891d22cc469dffaa6391b9896779cc55f4cea2e"
+  },
+  {
+    "number": 53,
+    "id": "high-brass",
+    "word": "brass",
+    "meaning": "黄铜；黄铜制品；铜管乐器",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-brass.webp",
+    "sha256": "346cec05196039aa516a7be0fc13c75f96e49b01a707b2f5c67b97297b4f9395"
+  },
+  {
+    "number": 54,
+    "id": "high-brazil",
+    "word": "Brazil",
+    "meaning": "巴西(国家名)",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-brazil.webp",
+    "sha256": "481711154b1dd8f6bab763a98eade2e96465a9ef83a1e0615cd081b9ed956720"
+  },
+  {
+    "number": 55,
+    "id": "high-breast",
+    "word": "breast",
+    "meaning": "乳房；胸部",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-breast.webp",
+    "sha256": "2b6b01f5803062e54b5185426532c26281462f125d625d1085315be856a7d614"
+  },
+  {
+    "number": 56,
+    "id": "high-bridegroom",
+    "word": "bridegroom",
+    "meaning": "新郎",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-bridegroom.webp",
+    "sha256": "65e88ee53b3c7b8503706205268ea88e3acf32c1d60a22915a8b38ac0818d3d6"
+  },
+  {
+    "number": 57,
+    "id": "high-broad",
+    "word": "broad",
+    "meaning": "宽阔的；广阔的；广泛的",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-broad.webp",
+    "sha256": "62a6ebea9015395244f88360bbe9eb2789b0188566c796c193baa2b118bbb0ff"
+  },
+  {
+    "number": 58,
+    "id": "high-broom",
+    "word": "broom",
+    "meaning": "扫把；扫帚；金雀花",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-broom.webp",
+    "sha256": "6387e184d87bbb666ccd5b23585f6e44ab061347425a349339c8d7c08c18d1ee"
+  },
+  {
+    "number": 59,
+    "id": "high-buddhism",
+    "word": "Buddhism",
+    "meaning": "n.佛教",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-buddhism.webp",
+    "sha256": "0f34942881d51ea9dfa2c716989d8b94c6e6f0b8b8055d3535343c04803af6f9"
+  },
+  {
+    "number": 60,
+    "id": "high-buddhist",
+    "word": "Buddhist",
+    "meaning": "a.佛教的n.佛教徒",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-buddhist.webp",
+    "sha256": "25e84d3892a544f5f887e94c54143416e74cb1564cfabd7accad42c78f58a681"
+  },
+  {
+    "number": 61,
+    "id": "high-bulgaria",
+    "word": "Bulgaria",
+    "meaning": "保加利亚(国家名)",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-bulgaria.webp",
+    "sha256": "1ed2ee6511ba0261ff38a38874aaea79ec456b566d3c6eb32943c96ca2c5504c"
+  },
+  {
+    "number": 62,
+    "id": "high-bun",
+    "word": "bun",
+    "meaning": "圆面包；小圆甜饼",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-bun.webp",
+    "sha256": "5a2ce013b0a9de1b199f4bad18c17826a2beb3c19aa085790df0e0b2c1bb4e86"
+  },
+  {
+    "number": 63,
+    "id": "high-bunol",
+    "word": "Bunol",
+    "meaning": "布尼奥尔(西班牙小镇)",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-bunol.webp",
+    "sha256": "ff7d41be38a95f2a3540c90cfd607626921580a040f442661e47c4d16146e690"
+  },
+  {
+    "number": 64,
+    "id": "high-cairo",
+    "word": "Cairo",
+    "meaning": "开罗(埃及首都)",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-cairo.webp",
+    "sha256": "5a24a30d4ccd7f333a571864a3ae961fcdf592f522d2b198a7e8f49d61a4567b"
+  },
+  {
+    "number": 65,
+    "id": "high-calculate",
+    "word": "calculate",
+    "meaning": "计算；核算；预测",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-calculate.webp",
+    "sha256": "2612b74540fef6b3edab215d73befa6149ba9caaca78de6edae7018ac400551f"
+  },
+  {
+    "number": 66,
+    "id": "high-california",
+    "word": "California",
+    "meaning": "加利福尼亚(美国州名)",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-california.webp",
+    "sha256": "c936d5f8524b715bbf7ccd4d3d2d9c083eb0d3e183798a066a94d0a7f8328292"
+  },
+  {
+    "number": 67,
+    "id": "high-calligraphy",
+    "word": "calligraphy",
+    "meaning": "书法；书法艺术",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-calligraphy.webp",
+    "sha256": "889d2ca81a231dcaf48f967145d71ff8fee5e18b31d2499a1aaa36201106f53b"
+  },
+  {
+    "number": 68,
+    "id": "high-cambridge",
+    "word": "Cambridge",
+    "meaning": "剑桥(英国城市)",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-cambridge.webp",
+    "sha256": "9c532aa81197b3ff1c6a3d7e94437e7d6872805ec6d6e8c3a3ceb92cba571938"
+  },
+  {
+    "number": 69,
+    "id": "high-camel",
+    "word": "camel",
+    "meaning": "骆驼",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-camel.webp",
+    "sha256": "c7e7a5825cba4a83cda5b9785895c8e09797fb537fe33f7c9dc8ff48518dfc21"
+  },
+  {
+    "number": 70,
+    "id": "high-cancer",
+    "word": "cancer",
+    "meaning": "癌；癌症；毒瘤",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-cancer.webp",
+    "sha256": "b169c73ac57086912e15c3531b75d36e3cf4b17cc4bfd4bbf995367a2bec95bc"
+  },
+  {
+    "number": 71,
+    "id": "high-cantonese",
+    "word": "Cantonese",
+    "meaning": "adj.广东的;粤语的n.粤语",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-cantonese.webp",
+    "sha256": "3e670999e3fa1b141967dfb629260cc47329f8c49de9e2fc5fc149719acd5dac"
+  },
+  {
+    "number": 72,
+    "id": "high-cardiac",
+    "word": "cardiac",
+    "meaning": "心脏病的；心脏的",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-cardiac.webp",
+    "sha256": "6232422e84efa3e192fa64e86f104d6b102a2fa71bb1f5fa8d10ddec885b32a2"
+  },
+  {
+    "number": 73,
+    "id": "high-carla",
+    "word": "Carla",
+    "meaning": "卡拉",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-carla.webp",
+    "sha256": "1345e355983e11f5edaa784e9703f82ffd95e91742817cc4a1b1f33288ef905f"
+  },
+  {
+    "number": 74,
+    "id": "high-cart",
+    "word": "cart",
+    "meaning": "n.手推车;运货马车",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-cart.webp",
+    "sha256": "32b260f7504363098f44fa05d411c4875f410793720d379b12473593f3a41903"
+  },
+  {
+    "number": 75,
+    "id": "high-categorise",
+    "word": "categorise",
+    "meaning": "把……分类（加以归类",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-categorise.webp",
+    "sha256": "3f0c167c7b1a36ebfc34d3cda27c1271f489ac106e76666ff85479c5fb711cd0"
+  },
+  {
+    "number": 76,
+    "id": "high-cemetery",
+    "word": "cemetery",
+    "meaning": "墓地；公墓",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-cemetery.webp",
+    "sha256": "2635495c4b1f589f0a70e46aa87ffde466ede6e5036f3137ff02fab054090f60"
+  },
+  {
+    "number": 77,
+    "id": "high-charm",
+    "word": "charm",
+    "meaning": "魅力：迷人的特征；咒语",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-charm.webp",
+    "sha256": "15ee224597bb022f856f5ee3f52cf9b0d6bab42478256f36ca9b6077bafb85c5"
+  },
+  {
+    "number": 78,
+    "id": "high-chicago",
+    "word": "Chicago",
+    "meaning": "芝加哥(美国城市)",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-chicago.webp",
+    "sha256": "759340b2892a748207ffcafd2c1a0db2675c60932c1f1f6a657b53d2807bd26a"
+  },
+  {
+    "number": 79,
+    "id": "high-chiwen",
+    "word": "chiwen",
+    "meaning": "鸱吻",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-chiwen.webp",
+    "sha256": "3d512acebe411777e2931a7df63ee855c6b84ac6d07006aadef9456172955093"
+  },
+  {
+    "number": 80,
+    "id": "high-choke",
+    "word": "choke",
+    "meaning": "使）窒息；（使）哽咽",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-choke.webp",
+    "sha256": "c6979b6b2e4ab4b8c0f3af68944b6ed01b3b9f67fdac4fe6647f36e8825bb737"
+  },
+  {
+    "number": 81,
+    "id": "high-cholera",
+    "word": "cholera",
+    "meaning": "霍乱",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-cholera.webp",
+    "sha256": "27c7fc63e786acbd79d1bcb3d7774dbec51bee6c415d68a0fee15d388d1c9891"
+  },
+  {
+    "number": 82,
+    "id": "high-christianity",
+    "word": "Christianity",
+    "meaning": "n.基督教",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-christianity.webp",
+    "sha256": "5ef0b7d54f3a54a2c85ea8de1f47a54bb965afbb86ed7d68aff5325d9fc4afa7"
+  },
+  {
+    "number": 83,
+    "id": "high-cinquain",
+    "word": "cinquain",
+    "meaning": "五行诗",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-cinquain.webp",
+    "sha256": "44638a297d36e39d00e11858deda18f759c90ff82aaa8afcae7ab1cc091232f1"
+  },
+  {
+    "number": 84,
+    "id": "high-civilisation",
+    "word": "civilisation",
+    "meaning": "n.文明;文明世界",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-civilisation.webp",
+    "sha256": "c5204d3f97cf27c9e5efc02eee029599efa954e6f8244a4b658cecccb1b17f2e"
+  },
+  {
+    "number": 85,
+    "id": "high-clone",
+    "word": "clone",
+    "meaning": "vt.克隆n.克隆动物/植物",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-clone.webp",
+    "sha256": "af013e4e2c6e5374bfc5f6a4cb5482b66559020dac20bef7669746e57a81b4e7"
+  },
+  {
+    "number": 86,
+    "id": "high-closing",
+    "word": "closing",
+    "meaning": "结尾的；结束的；停业；关闭；倒闭；最后",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-closing.webp",
+    "sha256": "dd8446dc2c8448e80bc7f343afe73aeb1ab3f865ce7ad092d38c382bd3ad87fb"
+  },
+  {
+    "number": 87,
+    "id": "high-clover",
+    "word": "clover",
+    "meaning": "三叶草",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-clover.webp",
+    "sha256": "be80c3f7b46e16347d222bb063e2ae5ee784823a3fe1b078476ce2630da87929"
+  },
+  {
+    "number": 88,
+    "id": "high-cm",
+    "word": "cm",
+    "meaning": "abbr.厘米",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-cm.webp",
+    "sha256": "2b4debdc34a64a50ac6aa47132caa47714741af6d73d340c8d39304eebc2a104"
+  },
+  {
+    "number": 89,
+    "id": "high-cobblestone",
+    "word": "cobblestone",
+    "meaning": "铺有鹅卵石的",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-cobblestone.webp",
+    "sha256": "b25752bc728e99b1fafc76ba6c7940c9d70dbe6a08261b7babb6fa45a6855f19"
+  },
+  {
+    "number": 90,
+    "id": "high-colombo",
+    "word": "Colombo",
+    "meaning": "科伦坡(斯里兰卡首都)",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-colombo.webp",
+    "sha256": "99068aca5ece7b6b44751683b64262b241d338e73bfed1b51d378d205f332173"
+  },
+  {
+    "number": 91,
+    "id": "high-command",
+    "word": "command",
+    "meaning": "指令；命令；控制；命令；控制",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-command.webp",
+    "sha256": "de9e7c7dc49c8fc33d9589358ea8729f36497c7a7fc0a1cffd1d332bec293cb8"
+  },
+  {
+    "number": 92,
+    "id": "high-commercialisation",
+    "word": "commercialisation",
+    "meaning": "n.商业化",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-commercialisation.webp",
+    "sha256": "0068018781427e37765431bf84d0f4206354595a294914586ed9ba6871b0797e"
+  },
+  {
+    "number": 93,
+    "id": "high-commercialise",
+    "word": "commercialise",
+    "meaning": "vt.使商业化;用…牟利",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-commercialise.webp",
+    "sha256": "0aec94cd8d0b11490258a4f901e073fca0079afb835457bfc6d2456bb7f66b53"
+  },
+  {
+    "number": 94,
+    "id": "high-committed",
+    "word": "committed",
+    "meaning": "尽心尽力的；坚定的；坚信的",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-committed.webp",
+    "sha256": "c73b14b7b83503cb52ff0003202a8d9db4c274df4f6d0e1d820276b7dcafd492"
+  },
+  {
+    "number": 95,
+    "id": "high-committee",
+    "word": "committee",
+    "meaning": "委员会",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-committee.webp",
+    "sha256": "96c145f246906005e5750b389d93767210a847ff4b8ea5014159a3badefcc945"
+  },
+  {
+    "number": 96,
+    "id": "high-communist",
+    "word": "communist",
+    "meaning": "共产主义的；共产主义者(；与……冲突或抵触",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-communist.webp",
+    "sha256": "e471d5b6353fad9995990c2349d0caf3ccdd38d5ad657a5ca72387c1f65f8cb5"
+  },
+  {
+    "number": 97,
+    "id": "high-competence",
+    "word": "competence",
+    "meaning": "能力；胜任；本领",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-competence.webp",
+    "sha256": "98908a5c8b3174b835fd71b51c1c19ebf86a83dd15e506791caf14da048a08d8"
+  },
+  {
+    "number": 98,
+    "id": "high-composer",
+    "word": "composer",
+    "meaning": "作曲者；作曲家",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-composer.webp",
+    "sha256": "1481c42e2b252d16bf5b0993c8f72377a227367afbd0cecac8a51a8585e9051b"
+  },
+  {
+    "number": 99,
+    "id": "high-confucianism",
+    "word": "Confucianism",
+    "meaning": "n.孔子学说;儒家(学说)",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-confucianism.webp",
+    "sha256": "2cd2d6a8962085e019460ec9470a97dcb8f25fd8a9f859676463d92011f57650"
+  },
+  {
+    "number": 100,
+    "id": "high-confucius",
+    "word": "Confucius",
+    "meaning": "n.孔子",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-confucius.webp",
+    "sha256": "abe3e3f0bcae8080b8a1b3d24e3c712f7793a7e4df6cf47e8bd2a86bd73feb23"
+  },
+  {
+    "number": 101,
+    "id": "high-confusing",
+    "word": "confusing",
+    "meaning": "adj.难以理解的;不清楚的",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-confusing.webp",
+    "sha256": "14d27381e157abe93b7b223f2a15d4eed9f85b8a2b374c27d951c09696e39c45"
+  },
+  {
+    "number": 102,
+    "id": "high-consistent",
+    "word": "consistent",
+    "meaning": "一致的；连续的",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-consistent.webp",
+    "sha256": "104cd090591f4f0d1337843152b2b17da1c8ddc4bb38994b780c1902dd6c8a8f"
+  },
+  {
+    "number": 103,
+    "id": "high-consultation",
+    "word": "consultation",
+    "meaning": "咨询；咨询会",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-consultation.webp",
+    "sha256": "4b58cf4252a20a3ab9e9557221a31c8eaa00702acc2ca140a96b9b362841f13d"
+  },
+  {
+    "number": 104,
+    "id": "high-contradictory",
+    "word": "contradictory",
+    "meaning": "相互矛盾的；对立的；不一致的",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-contradictory.webp",
+    "sha256": "6964e38e1312652f3f91f9af5b180f6d197ede987d575ceca90835ac648921fc"
+  },
+  {
+    "number": 105,
+    "id": "high-contrast",
+    "word": "contrast",
+    "meaning": "对比；对照（；对比；对照",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-contrast.webp",
+    "sha256": "f359d1c17cc8baab8c8e8e9c58c23a36dc476e7a8d2cce6cce4e61a2d37e4e54"
+  },
+  {
+    "number": 106,
+    "id": "high-convey",
+    "word": "convey",
+    "meaning": "表达；传递（思想、感情等）；传送",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-convey.webp",
+    "sha256": "8a1ad12026873fe1774902f1600d8a57ba371f05f6a9225aad70654394904636"
+  },
+  {
+    "number": 107,
+    "id": "high-coverage",
+    "word": "coverage",
+    "meaning": "新闻报道；覆盖范围",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-coverage.webp",
+    "sha256": "40616d68780d755ac6120a2406f9ae8f9e81ce294eb030833719e23298ad42e9"
+  },
+  {
+    "number": 108,
+    "id": "high-cpr",
+    "word": "CPR",
+    "meaning": "abbr.心肺复苏",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-cpr.webp",
+    "sha256": "1b5ffb833dd26ee964ca0feed8f665f24df38ce781d0b43b609f5fef89dea7fa"
+  },
+  {
+    "number": 109,
+    "id": "high-creatively",
+    "word": "creatively",
+    "meaning": "创造性地；有创造力地",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-creatively.webp",
+    "sha256": "823afcdfd61780f890ab903f47f30e0416ee8aea2ed56c87911517abf7fc6b8c"
+  },
+  {
+    "number": 110,
+    "id": "high-criticise",
+    "word": "criticise",
+    "meaning": "vi.&vt.批评;指责;评价",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-criticise.webp",
+    "sha256": "be69313afb394bdde7c2e2c8959bb3d2b311d0e4056fb88c50d1518187529579"
+  },
+  {
+    "number": 111,
+    "id": "high-criticism",
+    "word": "criticism",
+    "meaning": "批评；指责；评论",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-criticism.webp",
+    "sha256": "c28eb56119e4ffb2bf5e4c050151510ccb67c27fffaf76e01540405117f895b5"
+  },
+  {
+    "number": 112,
+    "id": "high-crush",
+    "word": "crush",
+    "meaning": "毁坏；压坏；压碎；拥挤的人群",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-crush.webp",
+    "sha256": "eb64fb3e737e14b14fa0522601922b37bb010f24def34c8ff98c75ddf9a74b87"
+  },
+  {
+    "number": 113,
+    "id": "high-cue",
+    "word": "cue",
+    "meaning": "提示；暗示；信号；给（某人）暗示（或提示",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-cue.webp",
+    "sha256": "c420f31c3e21239bb0c195c61c55f823d93c9199ced4ae6818031f530146c757"
+  },
+  {
+    "number": 114,
+    "id": "high-cusco",
+    "word": "Cusco",
+    "meaning": "库斯科(秘鲁城市)",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-cusco.webp",
+    "sha256": "6b7ca8614ffa7a8bb63ea40f4a939d1b6cd28c0bf65af8067aafead71656df91"
+  },
+  {
+    "number": 115,
+    "id": "high-cv",
+    "word": "CV",
+    "meaning": "履历；简历",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-cv.webp",
+    "sha256": "e3d26116c8c46d8697c7ab95cad4d08f82b5d0a2314bba743131fc4c67c5ff40"
+  },
+  {
+    "number": 116,
+    "id": "high-cyberbully",
+    "word": "cyberbully",
+    "meaning": "网霸；网络欺凌",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-cyberbully.webp",
+    "sha256": "3d393b807383da10f639ea9803c5a804ce15d6d6a448f49f0cf24d0f75a468ca"
+  },
+  {
+    "number": 117,
+    "id": "high-cypress",
+    "word": "cypress",
+    "meaning": "n.柏树",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-cypress.webp",
+    "sha256": "3db830870eeb21662d1bfcc47200fec927a060cc5e1ac4e50c64e39a7b392581"
+  },
+  {
+    "number": 118,
+    "id": "high-dairy",
+    "word": "dairy",
+    "meaning": "奶制的；乳品（业）的；乳制品；乳品店；牛奶厂",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-dairy.webp",
+    "sha256": "9987f8a25edbb3e2a990e3c6bcb104b7009bc246e0bab0c68dc808224b05e7d7"
+  },
+  {
+    "number": 119,
+    "id": "high-danish",
+    "word": "Danish",
+    "meaning": "n.丹麦语;丹麦人a.丹麦的",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-danish.webp",
+    "sha256": "6849a8b642f5ada5b773d5905e7c970e3bef61a16aed7f7e51d981b32b071333"
+  },
+  {
+    "number": 120,
+    "id": "high-ddt",
+    "word": "DDT",
+    "meaning": "n.滴滴涕(旧时农业杀虫剂)",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-ddt.webp",
+    "sha256": "086757ddb3966c54ce984e4e22c1091a75d1d0fe69dd095ecbaa3b728c4eaf36"
+  },
+  {
+    "number": 121,
+    "id": "high-dedicate",
+    "word": "dedicate",
+    "meaning": "把……奉献给",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-dedicate.webp",
+    "sha256": "96b5617e7d4e4b5aead4b127f6f9ace9d4ee38b2116df16707b5bb9987ae9905"
+  },
+  {
+    "number": 122,
+    "id": "high-dehydration",
+    "word": "dehydration",
+    "meaning": "脫水",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-dehydration.webp",
+    "sha256": "8b35026ac1f882167e960218653629509ee9591b9325af8d0a096089e3b805da"
+  },
+  {
+    "number": 123,
+    "id": "high-desire",
+    "word": "desire",
+    "meaning": "渴望；欲望；渴望；期望",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-desire.webp",
+    "sha256": "dfead2806d14b62022e2e4d0522f895ae3b34b3ad6cdb5c9f461bce0faca4e56"
+  },
+  {
+    "number": 124,
+    "id": "high-detect",
+    "word": "detect",
+    "meaning": "发现；查明",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-detect.webp",
+    "sha256": "de474e67614a5280d5d9a0bef3b5b6198ff888d45dee2536e6b62d39ddfbb100"
+  },
+  {
+    "number": 125,
+    "id": "high-determined",
+    "word": "determined",
+    "meaning": "有决心的；意志坚定的",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-determined.webp",
+    "sha256": "f28d5d859d15b3afa20d6bc4c3bbafeb659f0dd64500d2dadf1c3a07364baaba"
+  },
+  {
+    "number": 126,
+    "id": "high-dewdrop",
+    "word": "dewdrop",
+    "meaning": "露珠；水珠",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-dewdrop.webp",
+    "sha256": "665fad39c1c8bba6732078bb1a1c52c84b9a7112833a1388a4d0016e10085fb7"
+  },
+  {
+    "number": 127,
+    "id": "high-diarrhoea",
+    "word": "diarrhoea",
+    "meaning": "腹泻",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-diarrhoea.webp",
+    "sha256": "3514f3e19f2c1e2054f8515be38d749ffc428b5698bcf3225aaa935c80206321"
+  },
+  {
+    "number": 128,
+    "id": "high-didgeridoo",
+    "word": "didgeridoo",
+    "meaning": "迪吉里杜管",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-didgeridoo.webp",
+    "sha256": "40c44dd3027ea4005e16972e31f72840ddd8cd168063eb90263959e17a8e7f8d"
+  },
+  {
+    "number": 129,
+    "id": "high-dilemma",
+    "word": "dilemma",
+    "meaning": "进退两难的境地；困境",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-dilemma.webp",
+    "sha256": "71bd6f48385aa3653442a7f26619171728ead5a186f1867aa0fb6ecdac042379"
+  },
+  {
+    "number": 130,
+    "id": "high-diner",
+    "word": "diner",
+    "meaning": "尤指餐馆的）就餐者",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-diner.webp",
+    "sha256": "5f2fd51ae0a1a8e74840173059ba5ff01c0d05fc478a7bff0900873441705730"
+  },
+  {
+    "number": 131,
+    "id": "high-dioxide",
+    "word": "dioxide",
+    "meaning": "二氧化物(；编；自制力；纪律；学科；自我控制；管教；处罚",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-dioxide.webp",
+    "sha256": "7462415499a967cba3c3a1a1da0be376569b3244c552db465dd41e8f96f5de3a"
+  },
+  {
+    "number": 132,
+    "id": "high-disability",
+    "word": "disability",
+    "meaning": "缺陷；障碍",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-disability.webp",
+    "sha256": "c2a1cb17867d8369e1b0b543144dc86ab1003753a7dda945bc86fe92bf164e0f"
+  },
+  {
+    "number": 133,
+    "id": "high-disneyland",
+    "word": "Disneyland",
+    "meaning": "迪士尼乐园",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-disneyland.webp",
+    "sha256": "16fc1e471e298ef3a0892ccda79d381d6b9d58ba227afbd96e686308f2434de2"
+  },
+  {
+    "number": 134,
+    "id": "high-distant",
+    "word": "distant",
+    "meaning": "遥远的；远处的；疏远的；心不在焉的",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-distant.webp",
+    "sha256": "7677a6524e54fa6707ec37b0c7ab2c27ad357060c0949dce5fb5ea8a2a15f4d7"
+  },
+  {
+    "number": 135,
+    "id": "high-dock",
+    "word": "dock",
+    "meaning": "两架航天器）对接：（使）；进港；码头；船坞",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-dock.webp",
+    "sha256": "7bd9557156ddbd8af4f3e3c3d740dc24333d89b369d24d49033c787f691981c7"
+  },
+  {
+    "number": 136,
+    "id": "high-doctorate",
+    "word": "doctorate",
+    "meaning": "博士学位",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-doctorate.webp",
+    "sha256": "2b5f22bfb5ca18ec60db85f073eb0d4cd6f3642a7d38c37e9046b8257bd9a90e"
+  },
+  {
+    "number": 137,
+    "id": "high-dollywood",
+    "word": "Dollywood",
+    "meaning": "多莉山主题公园",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-dollywood.webp",
+    "sha256": "938de162b92a90cb2689fe89e3358f42dabd076b529de027b7bd4ef56c976769"
+  },
+  {
+    "number": 138,
+    "id": "high-dominate",
+    "word": "dominate",
+    "meaning": "支配；控制；占有优势",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-dominate.webp",
+    "sha256": "0d519ce54a17f041df4142608807d3c1f76b584ce0b4b6ef7079be42b7e3578d"
+  },
+  {
+    "number": 139,
+    "id": "high-doorway",
+    "word": "doorway",
+    "meaning": "n.门口;出入口;门道",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-doorway.webp",
+    "sha256": "0f2aeceefb2afd0c19759f5fd21bf063423976aa484b47cb404262e03e0d3495"
+  },
+  {
+    "number": 140,
+    "id": "high-dragon",
+    "word": "dragon",
+    "meaning": "龙",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-dragon.webp",
+    "sha256": "fdddf7c25ab9f8b83ada07d024aa8813d45a36078dd232682038c72196e30af8"
+  },
+  {
+    "number": 141,
+    "id": "high-dramatic",
+    "word": "dramatic",
+    "meaning": "a.巨大的;突然的;急剧的",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-dramatic.webp",
+    "sha256": "ac58d348abcd73a27a9de742a03205831aa0979c2a9b22ab28944f3a586f5f91"
+  },
+  {
+    "number": 142,
+    "id": "high-duration",
+    "word": "duration",
+    "meaning": "持续时间；期间",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-duration.webp",
+    "sha256": "b8ffd08b3d871e58931fb6cd29d62445337cce46b4925deba7ea6e0c6687bdf0"
+  },
+  {
+    "number": 143,
+    "id": "high-dynasty",
+    "word": "dynasty",
+    "meaning": "n.王朝;朝代",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-dynasty.webp",
+    "sha256": "4ce567ecb41a4eb55c5c0f643b50181f80c58f9a26473f890db73feb7d42ad77"
+  },
+  {
+    "number": 144,
+    "id": "high-ecuador",
+    "word": "Ecuador",
+    "meaning": "厄瓜多尔(国家名)",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-ecuador.webp",
+    "sha256": "d4793c9862516ba174c5639d4ab735d10028af0eae7fbac7fd0aad6e7f44401d"
+  },
+  {
+    "number": 145,
+    "id": "high-edmonton",
+    "word": "Edmonton",
+    "meaning": "埃德蒙顿(加拿大城市)",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-edmonton.webp",
+    "sha256": "cfd7c399bba7ec57c1409748ebe8e8fcf04d4c5fb4ad0a8836b5ba5f7cbe153a"
+  },
+  {
+    "number": 146,
+    "id": "high-educator",
+    "word": "educator",
+    "meaning": "教师；教育工作者；教育家",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-educator.webp",
+    "sha256": "822ac6df85efc6ecaa29d4730fcbba938e4dbb1377a2419a5306f56cc1156e93"
+  },
+  {
+    "number": 147,
+    "id": "high-egypt",
+    "word": "Egypt",
+    "meaning": "埃及(国家名)",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-egypt.webp",
+    "sha256": "0d0fa1b4a2d5333d17ff804dcf0992c86533dd5c1124d590c1053e3166084531"
+  },
+  {
+    "number": 148,
+    "id": "high-emphasis",
+    "word": "emphasis",
+    "meaning": "n.强调;重视;重要性",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-emphasis.webp",
+    "sha256": "0e531c35fe31cd1dad0440fdeee46126c366259484dc0fb5cfcf8e39211476f5"
+  },
+  {
+    "number": 149,
+    "id": "high-empire",
+    "word": "empire",
+    "meaning": "帝国",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-empire.webp",
+    "sha256": "835b9caec7fc85d063c28422174bcc5b6fe393fcc9d363ea2dbbc0923cb56152"
+  },
+  {
+    "number": 150,
+    "id": "high-enable",
+    "word": "enable",
+    "meaning": "使能够；使可能",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-enable.webp",
+    "sha256": "27e3914320b7d1ad4740dd85cb0e6a3e28f264e78ad0eb066ffd714668e9b82c"
+  },
+  {
+    "number": 151,
+    "id": "high-endanger",
+    "word": "endanger",
+    "meaning": "使遭受危险；危害",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-endanger.webp",
+    "sha256": "e4041c77a0636317c6ff5c666b3633b59aa564da6306492ef3cac67675911395"
+  },
+  {
+    "number": 152,
+    "id": "high-enterprise",
+    "word": "enterprise",
+    "meaning": "公司；企业；事业",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-enterprise.webp",
+    "sha256": "295f3966f6db238b04f6a8cad23b946d39c56c96626d93f9b9db0bc5b50811dc"
+  },
+  {
+    "number": 153,
+    "id": "high-enthusiastic",
+    "word": "enthusiastic",
+    "meaning": "热情的；热心的",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-enthusiastic.webp",
+    "sha256": "4b8e25d542c053207e2ec4efc54fb068d7d739a34ff96741246bbb518c68ae77"
+  },
+  {
+    "number": 154,
+    "id": "high-envoy",
+    "word": "envoy",
+    "meaning": "使者；使节；代表",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-envoy.webp",
+    "sha256": "8fa08b5b54fd12164424fa453594fffc0cc93d4f1124a39eff164f7d74df5644"
+  },
+  {
+    "number": 155,
+    "id": "high-epidemiology",
+    "word": "epidemiology",
+    "meaning": "流行病学",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-epidemiology.webp",
+    "sha256": "5886a9ccd38012af56460764da4d639469b2715f73072f2a2e898092aa436b6b"
+  },
+  {
+    "number": 156,
+    "id": "high-ethnic",
+    "word": "ethnic",
+    "meaning": "具有民族特色的；异国风味的；民族的；种族的",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-ethnic.webp",
+    "sha256": "3395f1c4ef0f959c47a80e07f56c7efdf7ddac4e3b27386324c215ac4e9463d2"
+  },
+  {
+    "number": 157,
+    "id": "high-evacuate",
+    "word": "evacuate",
+    "meaning": "疏敞；撤出；撤离",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-evacuate.webp",
+    "sha256": "93a06cf36b7dae4807edcfa6d73d3c51ffd966ebbdd891e0a790b72123ea29fa"
+  },
+  {
+    "number": 158,
+    "id": "high-examine",
+    "word": "examine",
+    "meaning": "仔细）检查；审查；测验",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-examine.webp",
+    "sha256": "a604641a4f98f018f2bb2059554107ca1fa5e069fcc89bb3936c2a33cad2aa07"
+  },
+  {
+    "number": 159,
+    "id": "high-exploit",
+    "word": "exploit",
+    "meaning": "开发；利用；剥削",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-exploit.webp",
+    "sha256": "969379a88aa8add0bce9771d4ddc79bbc352925f043de734472d14f7148b36ef"
+  },
+  {
+    "number": 160,
+    "id": "high-exposure",
+    "word": "exposure",
+    "meaning": "接触；体验；暴露；揭露",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-exposure.webp",
+    "sha256": "04d96d5f0c76204422e5ed36b5fcdb103c91ece4f302bfe0929d3b9bd40c5e78"
+  },
+  {
+    "number": 161,
+    "id": "high-extension",
+    "word": "extension",
+    "meaning": "扩建部分；扩大；电话分机",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-extension.webp",
+    "sha256": "47f37febce21e9db386968a00e1586b6fad75f0505841dc831275485572bfa61"
+  },
+  {
+    "number": 162,
+    "id": "high-extra-curricular",
+    "word": "extra-curricular",
+    "meaning": "课外的；课程以外的",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-extra-curricular.webp",
+    "sha256": "4c95f00bc641eeb5d99b367136bbe6b63deab81ad0fb4056bd873545d14681be"
+  },
+  {
+    "number": 163,
+    "id": "high-fable",
+    "word": "fable",
+    "meaning": "离言；寓言故事",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-fable.webp",
+    "sha256": "570a2b4656a2818a1d3f49c70b7d3198ebe7511dfd333525c5fb5244b7dd6cfb"
+  },
+  {
+    "number": 164,
+    "id": "high-fake",
+    "word": "fake",
+    "meaning": "假装的；假的；冒充的",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-fake.webp",
+    "sha256": "1a84ec4bacfdbb980a705750deae10e27e1e217b2f1c15d68443000c955f8666"
+  },
+  {
+    "number": 165,
+    "id": "high-faraway",
+    "word": "faraway",
+    "meaning": "遥远的",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-faraway.webp",
+    "sha256": "ea0133d6fb15c4fdaf9b6fdc95664e9564ea1957942a7291ba1f5de418feb4b7"
+  },
+  {
+    "number": 166,
+    "id": "high-fifa",
+    "word": "FIFA",
+    "meaning": "abbr.(源自法语)国际足联",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-fifa.webp",
+    "sha256": "5fea81de572cbb18c14a1a4a831c946ab67b3cbff7a1da338bda933cee373370"
+  },
+  {
+    "number": 167,
+    "id": "high-fig",
+    "word": "fig",
+    "meaning": "无花果",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-fig.webp",
+    "sha256": "3b0513c33acc34626e401f17b24c42ecfa2382728ba018ae02dbddbf527debaa"
+  },
+  {
+    "number": 168,
+    "id": "high-firecracker",
+    "word": "firecracker",
+    "meaning": "鞭炮；爆竹",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-firecracker.webp",
+    "sha256": "3a3bb075e1742fd08b21063655c50e5cb046706a79e6dbca260fa2fa273754f0"
+  },
+  {
+    "number": 169,
+    "id": "high-fist",
+    "word": "fist",
+    "meaning": "拳；拳头",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-fist.webp",
+    "sha256": "1e23213235d9426b599179a110c7efffbae27a1862b1b37be78e9fb0e4bace18"
+  },
+  {
+    "number": 170,
+    "id": "high-flash",
+    "word": "flash",
+    "meaning": "n.光;信号vi.闪耀;闪光",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-flash.webp",
+    "sha256": "eabea93d1486d31e2a68a1498e9ca1f507789560edd277b66acbc2dd700aa2d6"
+  },
+  {
+    "number": 171,
+    "id": "high-flip",
+    "word": "flip",
+    "meaning": "使）快速翻转；（用手指）轻抛",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-flip.webp",
+    "sha256": "4e512e0f6a20ddd9b44a923eaad3c01cf88bdcfabb9a583cefb6a9af870709c5"
+  },
+  {
+    "number": 172,
+    "id": "high-forehead",
+    "word": "forehead",
+    "meaning": "n.额;前额",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-forehead.webp",
+    "sha256": "c19e1674dba959ab08f7f268ffd3608b9a2e6fbc4ee5337ee0352017955255f4"
+  },
+  {
+    "number": 173,
+    "id": "high-foundation",
+    "word": "foundation",
+    "meaning": "n.创建;基础;地基",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-foundation.webp",
+    "sha256": "bb31381e33614b82b954424927345e164a93ca95ca2e8bd559dee2920d099269"
+  },
+  {
+    "number": 174,
+    "id": "high-frank",
+    "word": "frank",
+    "meaning": "坦率的；直率的；坦白说；坦率地说",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-frank.webp",
+    "sha256": "fc9d5af89fc91a01efcb175241df26444411de61ae7a23f7613e004739364f54"
+  },
+  {
+    "number": 175,
+    "id": "high-freshman",
+    "word": "freshman",
+    "meaning": "中学）九年级学生；（大学；一年级新生",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-freshman.webp",
+    "sha256": "d11169105ee4432e0cbdc87d59132f1d19ddaaa8213eb09460a82b7e775ab6e4"
+  },
+  {
+    "number": 176,
+    "id": "high-frontier",
+    "word": "frontier",
+    "meaning": "边境；国界；边远地区",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-frontier.webp",
+    "sha256": "80cc69fd79ba87737f9cf4e5eafb6971b2280510c8de01a5a25072ad1d094081"
+  },
+  {
+    "number": 177,
+    "id": "high-frown",
+    "word": "frown",
+    "meaning": "皱眉",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-frown.webp",
+    "sha256": "ffc69a444ba6998fc7201772c87a98334cac71751b728160f4cde045e9ca4bd6"
+  },
+  {
+    "number": 178,
+    "id": "high-frustrated",
+    "word": "frustrated",
+    "meaning": "懊恼的；沮丧的；失意的",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-frustrated.webp",
+    "sha256": "96f5002069febfc748ab988b3c369eab6e476fb3448a2479c2ea52c84f4ee1d9"
+  },
+  {
+    "number": 179,
+    "id": "high-fry",
+    "word": "fry",
+    "meaning": "油煎的食物；油炸；油炒；油煎",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-fry.webp",
+    "sha256": "549436e763ed850eb498ee13af3e09b90d0343d34b24f0584d1f1d49f631a0a1"
+  },
+  {
+    "number": 180,
+    "id": "high-genuine",
+    "word": "genuine",
+    "meaning": "真正的；真诚的；可信赖的",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-genuine.webp",
+    "sha256": "9eeb599f981eaddb8ed1bd1a36a746054ad5f03342d5799223cee3be167bf934"
+  },
+  {
+    "number": 181,
+    "id": "high-geothermal",
+    "word": "geothermal",
+    "meaning": "地热公园",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-geothermal.webp",
+    "sha256": "b8d3e7b7d6131fb4b3354e5d3c5e5f23ec5e05ddc196df044419fe8a6e3cf798"
+  },
+  {
+    "number": 182,
+    "id": "high-germ",
+    "word": "germ",
+    "meaning": "微生物；细菌；病菌",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-germ.webp",
+    "sha256": "8323a965cdbe1631e50037765d348560ad3288e180de4465f6bc1b8e6f3eb2d4"
+  },
+  {
+    "number": 183,
+    "id": "high-gesture",
+    "word": "gesture",
+    "meaning": "手势；姿势；姿态",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-gesture.webp",
+    "sha256": "6fdb6aa8d1b714d9fb1b186b161c84a49fa6712be9e15150f2e78e7f8c557377"
+  },
+  {
+    "number": 184,
+    "id": "high-getaway",
+    "word": "getaway",
+    "meaning": "适合度假的地方",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-getaway.webp",
+    "sha256": "354bf5a4cc1997c5ca59e1e4d1e5eae35f5db8ffedc798949f95b2944edf17c9"
+  },
+  {
+    "number": 185,
+    "id": "high-geyser",
+    "word": "geyser",
+    "meaning": "n.间歇泉",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-geyser.webp",
+    "sha256": "1625f4920eade08590ddc9846283cf621ee34de6e6c11ca194af9e0c3490fea4"
+  },
+  {
+    "number": 186,
+    "id": "high-gifted",
+    "word": "gifted",
+    "meaning": "有天赋的；有天才的；天资聪慧的",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-gifted.webp",
+    "sha256": "1f8c8acffeee1b33fd191420ed153a791bc72bacb91eec194227301dc75b71c3"
+  },
+  {
+    "number": 187,
+    "id": "high-giverny",
+    "word": "Giverny",
+    "meaning": "吉维尼(法国小镇)",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-giverny.webp",
+    "sha256": "327625eacf16ad4d4d0d285df3cc38ce9d017be740adc5bc69a6822cdd6857af"
+  },
+  {
+    "number": 188,
+    "id": "high-glacier",
+    "word": "glacier",
+    "meaning": "冰川",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-glacier.webp",
+    "sha256": "108e7920c1230df204caa107301abc1f44491f08efa847404ae2cd7c108d47e0"
+  },
+  {
+    "number": 189,
+    "id": "high-glory",
+    "word": "glory",
+    "meaning": "菜誉；光菜；赞关",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-glory.webp",
+    "sha256": "58affb2b77b67d27341cb4b3a09ebb6b4d1e6ec4fe538e895b3f119dff484c93"
+  },
+  {
+    "number": 190,
+    "id": "high-good-tempered",
+    "word": "good-tempered",
+    "meaning": "a.脾气好的",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-good-tempered.webp",
+    "sha256": "9c61916131c561897f37f6920b9c648d93a4cb136f33958e0785f5315dc4e70c"
+  },
+  {
+    "number": 191,
+    "id": "high-gps",
+    "word": "GPS",
+    "meaning": "abbr.全球(卫星)定位系统",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-gps.webp",
+    "sha256": "fea5891d1e99fad36f80661919ec2012b1e40e7ce5642cff9a41c198269b535e"
+  },
+  {
+    "number": 192,
+    "id": "high-graffiti",
+    "word": "graffiti",
+    "meaning": "涂鸦；胡写乱画",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-graffiti.webp",
+    "sha256": "e1af548124af0902d475c41c8e124f1dd47091e74c9387fdf7f39d922df0b76b"
+  },
+  {
+    "number": 193,
+    "id": "high-graph",
+    "word": "graph",
+    "meaning": "图；图表；曲线图",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-graph.webp",
+    "sha256": "6ced67cbb02123afe7a90e13d2932d2d6433505ba598a1e41f92161903fc3d8e"
+  },
+  {
+    "number": 194,
+    "id": "high-gravity",
+    "word": "gravity",
+    "meaning": "重力；引力",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-gravity.webp",
+    "sha256": "851dc280c98bc9e7c5b16d22ed87858d6ff539cea691b6e1350cf6ca482a8912"
+  },
+  {
+    "number": 195,
+    "id": "high-gumbo",
+    "word": "gumbo",
+    "meaning": "秋葵汤（用秋葵英做的浓鸡汤或海鲜汤",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-gumbo.webp",
+    "sha256": "89d1a813ae6d50771c27c0ad299c5fed18fc37276a2d70b366fbe1696d8408aa"
+  },
+  {
+    "number": 196,
+    "id": "high-habitable",
+    "word": "habitable",
+    "meaning": "适合居住的(；编",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-habitable.webp",
+    "sha256": "cdc80ac164be51ff5ba2ea6a7442f0620b5230afd7f6363c286524731d43409d"
+  },
+  {
+    "number": 197,
+    "id": "high-haggis",
+    "word": "haggis",
+    "meaning": "n.(苏格兰)羊杂碎肚",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-haggis.webp",
+    "sha256": "3805bfcaa8d0071ad21e09c587d11d4e3a8fca41992ca62dfc64ac1c10ca6ccf"
+  },
+  {
+    "number": 198,
+    "id": "high-haiku",
+    "word": "haiku",
+    "meaning": "俳句",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-haiku.webp",
+    "sha256": "708078a2679863c7f13bbe51de18afb01444cd69819caa89333ece4fa3ef7bab"
+  },
+  {
+    "number": 199,
+    "id": "high-halifax",
+    "word": "Halifax",
+    "meaning": "哈利法克斯(加拿大城市)",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-halifax.webp",
+    "sha256": "67895d847505c322ef590cb0d3988fc9594f76861e3fc3cc6f9364567d604fc9"
+  },
+  {
+    "number": 200,
+    "id": "high-halloween",
+    "word": "Halloween",
+    "meaning": "n.万圣节前夕",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-halloween.webp",
+    "sha256": "48b619dce4c96ef88daeddd2e407c4fa65d399872df1ce98d22cf8ffa7147f41"
+  },
+  {
+    "number": 201,
+    "id": "high-handshake",
+    "word": "handshake",
+    "meaning": "握手",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-handshake.webp",
+    "sha256": "637100e058a3fd7025dc77710331d797315db01902179871d30a3dda7207ad9e"
+  },
+  {
+    "number": 202,
+    "id": "high-hazy",
+    "word": "hazy",
+    "meaning": "模糊的；朦胧的；困惑的(；起步前的优势",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-hazy.webp",
+    "sha256": "7ca49d5ece9f7483aab4041fb79f4971ec90be3ce11ad90d0f71d911ea6cf91f"
+  },
+  {
+    "number": 203,
+    "id": "high-hesitate",
+    "word": "hesitate",
+    "meaning": "vi.犹豫;迟疑;顾虑",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-hesitate.webp",
+    "sha256": "57f76edd018a104ac8371f6dc08f82ff039571a4fe8d493143ba196f80c9e1fa"
+  },
+  {
+    "number": 204,
+    "id": "high-high-end",
+    "word": "high-end",
+    "meaning": "adj.高端的",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-high-end.webp",
+    "sha256": "284b2ccdad61779b26f3b1be7590f1952478f3f54837c84d384a560b438efa12"
+  },
+  {
+    "number": 205,
+    "id": "high-hip-hop",
+    "word": "hip-hop",
+    "meaning": "n.嘻哈音乐;嘻哈文化",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-hip-hop.webp",
+    "sha256": "5b53b20799c6a5a50ebf3ad61ae640ad711d97f811de22e82acec892bba31a54"
+  },
+  {
+    "number": 206,
+    "id": "high-hitler",
+    "word": "Hitler",
+    "meaning": "希特勒",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-hitler.webp",
+    "sha256": "36b3288f41edf720ffc3289a7d79836e617fb50508590bcf861af6abe3e0a9d7"
+  },
+  {
+    "number": 207,
+    "id": "high-homesickness",
+    "word": "homesickness",
+    "meaning": "思乡病；乡愁",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-homesickness.webp",
+    "sha256": "f4a486f2d20ef867d9c20435aeb7044df86e7e9918715e958db32caebadf50f1"
+  },
+  {
+    "number": 208,
+    "id": "high-housing",
+    "word": "housing",
+    "meaning": "住房；住宅",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-housing.webp",
+    "sha256": "9fb405d7a3185c1ebf23c66e85cdec1de53c40fa3a3b7f587174e82e979a8699"
+  },
+  {
+    "number": 209,
+    "id": "high-humanistic",
+    "word": "humanistic",
+    "meaning": "人文主义的",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-humanistic.webp",
+    "sha256": "fdf7608b15e98dce4b30c73b88cc856ffaa94b0ef3e9715072edddb1af684a00"
+  },
+  {
+    "number": 210,
+    "id": "high-humanity",
+    "word": "humanity",
+    "meaning": "人性；人道；（统称）人类",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-humanity.webp",
+    "sha256": "9f511f4ce11ec4a9bfcdf07cccb4d49e36e76b3c73473327d3b8b45de69d747f"
+  },
+  {
+    "number": 211,
+    "id": "high-hunter",
+    "word": "hunter",
+    "meaning": "猎人",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-hunter.webp",
+    "sha256": "85436c71d1fb1442f4af675cb610e7f089738e2ace5b3828b2ad130aa982961a"
+  },
+  {
+    "number": 212,
+    "id": "high-hybrid",
+    "word": "hybrid",
+    "meaning": "杂交植（动）物；合成物；混合动力车",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-hybrid.webp",
+    "sha256": "83f4ce0a8e95200cff73b2fe5719141f4f0f97d059d53846aabdd6c36ca8deba"
+  },
+  {
+    "number": 213,
+    "id": "high-hypothetical",
+    "word": "hypothetical",
+    "meaning": "a.假设的;假定的",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-hypothetical.webp",
+    "sha256": "5e08a5e2dbb4c40489f19064420bea95538a15a9265caa4326ccae29877dda9a"
+  },
+  {
+    "number": 214,
+    "id": "high-iceland",
+    "word": "Iceland",
+    "meaning": "冰岛(国家名)",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-iceland.webp",
+    "sha256": "95695d5f5ec94664437576f832d920908294c63d1f5f3f7b07dbdce0079a23d4"
+  },
+  {
+    "number": 215,
+    "id": "high-idiom",
+    "word": "idiom",
+    "meaning": "习语；成语；主管；掌管；总的来说；总之",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-idiom.webp",
+    "sha256": "5f5e4f52d51aa51975ac9543e6afc824db17c3cfc72f7a4743d56738bd4d3f70"
+  },
+  {
+    "number": 216,
+    "id": "high-illegally",
+    "word": "illegally",
+    "meaning": "不合法地；非法地",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-illegally.webp",
+    "sha256": "820099923c02480c231ebdc88c73499a9edb5be2841e71f688524bf53f31e45d"
+  },
+  {
+    "number": 217,
+    "id": "high-imagery",
+    "word": "imagery",
+    "meaning": "n.形象的描述;意象;像",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-imagery.webp",
+    "sha256": "c8f49734edbc654d6786577ac5490261dfcd18224e07498ef5bf895d69bdd65d"
+  },
+  {
+    "number": 218,
+    "id": "high-immigrant",
+    "word": "immigrant",
+    "meaning": "外来）移民；外侨",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-immigrant.webp",
+    "sha256": "72a37446b607363fe0c18232cd3017856531e51a3f4215e769e8cf521636f8e9"
+  },
+  {
+    "number": 219,
+    "id": "high-import",
+    "word": "import",
+    "meaning": "进口；进口商品；进口；输入；引进；以防：以防万一；作为回报；作为回应",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-import.webp",
+    "sha256": "e55932f480c6545fd560cabbc1f65f45269ef05dc05897f3e574d258b61676ee"
+  },
+  {
+    "number": 220,
+    "id": "high-impressionism",
+    "word": "Impressionism",
+    "meaning": "n.印象主义;印象派",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-impressionism.webp",
+    "sha256": "0a621dd5f1ce2a3d93225296d0193f443b3a6f01421a956e91d998a66daa794c"
+  },
+  {
+    "number": 221,
+    "id": "high-inaction",
+    "word": "inaction",
+    "meaning": "无行动；不采取措施",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-inaction.webp",
+    "sha256": "aefd013098ba32bf42860f5a900350a405070ef509eb226225e481a60cca2a04"
+  },
+  {
+    "number": 222,
+    "id": "high-indonesia",
+    "word": "Indonesia",
+    "meaning": "度尼西亚(国家名)",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-indonesia.webp",
+    "sha256": "ba27e7a310958d512e9e738d3c6e40ce5ceacad21afa6001613fdc5ab7767e93"
+  },
+  {
+    "number": 223,
+    "id": "high-initiative",
+    "word": "initiative",
+    "meaning": "倡议；新方案",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-initiative.webp",
+    "sha256": "83b29cbf71af78af3339b7f1edf5f0a56b0514e061a2146d6900834fe0ba8a40"
+  },
+  {
+    "number": 224,
+    "id": "high-injured",
+    "word": "injured",
+    "meaning": "受伤的；有伤的",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-injured.webp",
+    "sha256": "2767663929cbd4a20ae0ade01ca5b42d00e9b982cbec2c19fd72b1fecb83a602"
+  },
+  {
+    "number": 225,
+    "id": "high-inner",
+    "word": "inner",
+    "meaning": "内部的；里面的；内心的",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-inner.webp",
+    "sha256": "66450ad2398455475ca70031d4c630ca3e835c190e28796becf07b6cf43a7e52"
+  },
+  {
+    "number": 226,
+    "id": "high-innocence",
+    "word": "innocence",
+    "meaning": "天真；单纯；无罪",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-innocence.webp",
+    "sha256": "1c5542281d661f9d1a1b33a06038ae93f037a521f91782509a335d7700bb800b"
+  },
+  {
+    "number": 227,
+    "id": "high-inquire",
+    "word": "inquire",
+    "meaning": "询问；打听",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-inquire.webp",
+    "sha256": "4698ec4c85cbdf31200f6bc0556581e0cb244d3b32a328a73b9d0d46dd685bde"
+  },
+  {
+    "number": 228,
+    "id": "high-institute",
+    "word": "institute",
+    "meaning": "n.(教育等)机构;机构建筑",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-institute.webp",
+    "sha256": "de0d9bafe8c1dc19e0ee3a9ee5d344e21066601372bed19cfe6d1d79aab730db"
+  },
+  {
+    "number": 229,
+    "id": "high-integrated",
+    "word": "integrated",
+    "meaning": "各部分密切协调的；综合的",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-integrated.webp",
+    "sha256": "87f315b9fa69bcd71dfd6032b95f062db3479e9ffbc67cdf32db80131ca6c9ed"
+  },
+  {
+    "number": 230,
+    "id": "high-interaction",
+    "word": "interaction",
+    "meaning": "交流；相互影响",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-interaction.webp",
+    "sha256": "211099d54e910e167e5b2b8e51e41ba2ef7dcb16829da1371f458da34c849be9"
+  },
+  {
+    "number": 231,
+    "id": "high-internal",
+    "word": "internal",
+    "meaning": "内部的；里面的",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-internal.webp",
+    "sha256": "f2fcc3c77719db4cbd1c5ed80757cb8725ce3347b96e652552820a6bd214fa60"
+  },
+  {
+    "number": 232,
+    "id": "high-intervention",
+    "word": "intervention",
+    "meaning": "介入；出面；干涉",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-intervention.webp",
+    "sha256": "eaf8f0789addd1dcdf33c86b29efbe409dcd63b13a8f76e3ce2ccd1c5e26ab7d"
+  },
+  {
+    "number": 233,
+    "id": "high-jade",
+    "word": "jade",
+    "meaning": "玉；翡翠：玉器；玉兔；月球车",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-jade.webp",
+    "sha256": "167c8997f894dec9cd0ba047e58bdfee2ef6c61e56de4f00907dc03ca6102845"
+  },
+  {
+    "number": 234,
+    "id": "high-jasper",
+    "word": "Jasper",
+    "meaning": "贾斯珀(加拿大城市)",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-jasper.webp",
+    "sha256": "7ff0c7b34019ee02937506b06c8f6199a4e25c1a82b752785317ee2dc32345d6"
+  },
+  {
+    "number": 235,
+    "id": "high-jean-philippe",
+    "word": "Jean-Philippe",
+    "meaning": "让-菲利普",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-jean-philippe.webp",
+    "sha256": "908bcdc041ffc32a4b8cc7b3ef6dfe57ac8981ceb86af871b622b2352c73b164"
+  },
+  {
+    "number": 236,
+    "id": "high-jewish",
+    "word": "Jewish",
+    "meaning": "a.犹太人的;犹太教的",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-jewish.webp",
+    "sha256": "e88e678f907544caea0a0638b90c70c4dc52cfc75194b58ecedefd016c9be6ea"
+  },
+  {
+    "number": 237,
+    "id": "high-john",
+    "word": "John",
+    "meaning": "A.Logan约翰・洛根",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-john.webp",
+    "sha256": "078015bd44f1bcf847ee623d447520fc6b2e15400b804bb7fc218fb672497f09"
+  },
+  {
+    "number": 238,
+    "id": "high-jolt",
+    "word": "jolt",
+    "meaning": "震动；摇晃；颠簸；使）震动；摇晃",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-jolt.webp",
+    "sha256": "c20e3a704f75efbea7f3404593568d95594e2e1e9863bfa9ee123bc5931a2f88"
+  },
+  {
+    "number": 239,
+    "id": "high-junk",
+    "word": "junk",
+    "meaning": "n.无用的东西",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-junk.webp",
+    "sha256": "21dc3bbe5158cd55befc8ced45250ca0ebde074da22a06c960181840a27763d8"
+  },
+  {
+    "number": 240,
+    "id": "high-jupiter",
+    "word": "Jupiter",
+    "meaning": "n.木星",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-jupiter.webp",
+    "sha256": "e11d818a58654e5e1a002b6a44c49288afb9f30895c7589d3fa076cc1954685b"
+  },
+  {
+    "number": 241,
+    "id": "high-justice",
+    "word": "justice",
+    "meaning": "公平；公正；合理(；版",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-justice.webp",
+    "sha256": "843f98e8aae300b2b8dfc984ed964656590f5a9ef5cc2f42aef94f4f3f8d3df0"
+  },
+  {
+    "number": 242,
+    "id": "high-kayaking",
+    "word": "kayaking",
+    "meaning": "划皮艇(；编",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-kayaking.webp",
+    "sha256": "135f059ffe5c6431e921b8a1ebe23e1fabb64fc847f9c6329bac8dd8f7c07991"
+  },
+  {
+    "number": 243,
+    "id": "high-kazak",
+    "word": "Kazak",
+    "meaning": "a.哈萨克族的n.哈萨克族人",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-kazak.webp",
+    "sha256": "ac7bd7b0070c8bb24d80482ac50107adabff2e81ac6df8b76a19b7c7a01d4f0e"
+  },
+  {
+    "number": 244,
+    "id": "high-kiwi",
+    "word": "kiwi",
+    "meaning": "几维（新西兰鸟",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-kiwi.webp",
+    "sha256": "d30a3e7c536f17cfffba31f989a092d0d1e2c00b00775a31935cc9a621705578"
+  },
+  {
+    "number": 245,
+    "id": "high-knob",
+    "word": "knob",
+    "meaning": "旋钮；球形把手(；版",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-knob.webp",
+    "sha256": "1cb773465df7f0e289f2d332b34b0d8c5aa0d9fc2d29d7419804a2f190d7b3a7"
+  },
+  {
+    "number": 246,
+    "id": "high-koala",
+    "word": "koala",
+    "meaning": "树袋熊；考拉",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-koala.webp",
+    "sha256": "57a8d77a504322910b80b80af0e514a6e00706aeead0e78abba3a927d448e91f"
+  },
+  {
+    "number": 247,
+    "id": "high-lap",
+    "word": "lap",
+    "meaning": "n.(坐着)大腿部;(跑道)一圈",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-lap.webp",
+    "sha256": "b2bd10c2bfc976685b4c35afaa0c40351596528b69754ad4f7baf81ed9ebafd6"
+  },
+  {
+    "number": 248,
+    "id": "high-lawn",
+    "word": "lawn",
+    "meaning": "草坪，草地",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-lawn.webp",
+    "sha256": "19756e395dc83f269d0dbf89aec65d0b909e42152d83fd5ad9bac7219fb51ece"
+  },
+  {
+    "number": 249,
+    "id": "high-leap",
+    "word": "leap",
+    "meaning": "n.跳跃;剧增vi.&vt.跳过",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-leap.webp",
+    "sha256": "fa84ca785c5080557e29152faa06857782ff537908a4858479e31a8649b4a69b"
+  },
+  {
+    "number": 250,
+    "id": "high-led",
+    "word": "LED",
+    "meaning": "abbr.发光二极管",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-led.webp",
+    "sha256": "59d5abc2466abb7f9568ec7f352a961e312be1243c53bfb13cba963e7229c88f"
+  },
+  {
+    "number": 251,
+    "id": "high-leftover",
+    "word": "leftover",
+    "meaning": "吃剩的；残留的；吃剩的食物；遗留物",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-leftover.webp",
+    "sha256": "c14004a2218e803ccd95f2514b3fc27c1e4760775d610514866661e4d118785f"
+  },
+  {
+    "number": 252,
+    "id": "high-leopard",
+    "word": "leopard",
+    "meaning": "豹",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-leopard.webp",
+    "sha256": "b844850cf35ef5dd7b0e052b527e85a0296361fa7c44837a48e50a2f91c4472b"
+  },
+  {
+    "number": 253,
+    "id": "high-liberation",
+    "word": "liberation",
+    "meaning": "解放；摆脱",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-liberation.webp",
+    "sha256": "46b5cfaa4933d09a3c8553554e078164315907ec0961cdbf6d02b282147fbca0"
+  },
+  {
+    "number": 254,
+    "id": "high-liberty",
+    "word": "liberty",
+    "meaning": "自由",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-liberty.webp",
+    "sha256": "cdffbd9b1447d9486a47a40dc5f899be91addb7a1b4dfa07f5a458ab11658884"
+  },
+  {
+    "number": 255,
+    "id": "high-licensed",
+    "word": "licensed",
+    "meaning": "得到正式许可的",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-licensed.webp",
+    "sha256": "45292fb0276951d355af64803ee112926620f3a9b20a8dc6b7722533051378a6"
+  },
+  {
+    "number": 256,
+    "id": "high-likely",
+    "word": "likely",
+    "meaning": "可能的；可能地",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-likely.webp",
+    "sha256": "cae0e780a51fa1d2295e937aea80e6bf1c1f59fe537f3865bdadcc57d037883a"
+  },
+  {
+    "number": 257,
+    "id": "high-located",
+    "word": "located",
+    "meaning": "位于",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-located.webp",
+    "sha256": "c8c4ccdafaa35f23e356bb5f879cbf03cc32502a928c0354657f4e8d2069f1e5"
+  },
+  {
+    "number": 258,
+    "id": "high-malaria",
+    "word": "malaria",
+    "meaning": "n.疟疾",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-malaria.webp",
+    "sha256": "ccae7bfb6363bdaeb3f5701c02699c7cf3a14f9b39e8a694c5dadb64830e501b"
+  },
+  {
+    "number": 259,
+    "id": "high-manned",
+    "word": "manned",
+    "meaning": "有人控制的；需人操纵的",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-manned.webp",
+    "sha256": "04e8662d868434ce5c0177b4ef1823ddb6a2b18de57438fff70b5bc30bf2ea34"
+  },
+  {
+    "number": 260,
+    "id": "high-manuka",
+    "word": "manuka",
+    "meaning": "麦卢卡蜂蜜",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-manuka.webp",
+    "sha256": "6bcfa04fe9052406b844feb669b9ca9e011c0c76b6c1ada2c9456690f2a11013"
+  },
+  {
+    "number": 261,
+    "id": "high-maple",
+    "word": "maple",
+    "meaning": "枫树；槭树",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-maple.webp",
+    "sha256": "adf475b1b0c5ac87a2cc92da7365362de0f6acd826664ee85b5cc3ef041b4d01"
+  },
+  {
+    "number": 262,
+    "id": "high-maritime",
+    "word": "maritime",
+    "meaning": "海的；海运的；海事的",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-maritime.webp",
+    "sha256": "0410fb9627b2a6cfa0ed42868422a6e486bb7b28f8f58c9c170d967d8ee231ab"
+  },
+  {
+    "number": 263,
+    "id": "high-masaccio",
+    "word": "Masaccio",
+    "meaning": "马萨乔(意)",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-masaccio.webp",
+    "sha256": "da2eb9eea2f64193763dd33f8ad5f729141c800b06fa821a08aa28f6945798cc"
+  },
+  {
+    "number": 264,
+    "id": "high-means",
+    "word": "means",
+    "meaning": "方式；方法；途径",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-means.webp",
+    "sha256": "6a7d6922990f48ebdce4186b1de58a0319b464f651d4a851d31a3981816c54c1"
+  },
+  {
+    "number": 265,
+    "id": "high-melbourne",
+    "word": "Melbourne",
+    "meaning": "墨尔本(澳大利亚城市)",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-melbourne.webp",
+    "sha256": "94a5caf0d56545da6b0873f3aad6f8f83cc903ca3234623add92c3d6678f9ff3"
+  },
+  {
+    "number": 266,
+    "id": "high-memorial",
+    "word": "memorial",
+    "meaning": "n.纪念碑;纪念物a.纪念的",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-memorial.webp",
+    "sha256": "2211fc66ae014ff4c422e971e6f5ba72a033cd37ff2f2933a6d805b5e448510b"
+  },
+  {
+    "number": 267,
+    "id": "high-memphis",
+    "word": "Memphis",
+    "meaning": "孟菲斯(美国城市)",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-memphis.webp",
+    "sha256": "260012f6ca255929858f81caa333cfb17fe10a78e1f7d637267524e13df8dee5"
+  },
+  {
+    "number": 268,
+    "id": "high-merchant",
+    "word": "merchant",
+    "meaning": "商人；批发商；海上货运的",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-merchant.webp",
+    "sha256": "79e4bad3d0aed58c2bf527ddfd0f550fce6e740183df677f6f8bce78c5777f19"
+  },
+  {
+    "number": 269,
+    "id": "high-metaphor",
+    "word": "metaphor",
+    "meaning": "暗喻；隐喻",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-metaphor.webp",
+    "sha256": "f61b07719e9124868d2630264f656a35f5bd892e43187008c3e538225a575a92"
+  },
+  {
+    "number": 270,
+    "id": "high-methane",
+    "word": "methane",
+    "meaning": "n.甲烷;沼气",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-methane.webp",
+    "sha256": "a10e669d6ff11cc38f60ef39c5a5004d14cae8e9918faaba885cb485cbaf52d6"
+  },
+  {
+    "number": 271,
+    "id": "high-michelangelo",
+    "word": "Michelangelo",
+    "meaning": "米开朗基罗(意)",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-michelangelo.webp",
+    "sha256": "955c995c24db3cacc32f53f422a60af5992f735652df5ce48f2b0fd1e3b4b6bb"
+  },
+  {
+    "number": 272,
+    "id": "high-might",
+    "word": "might",
+    "meaning": "力量；威力",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-might.webp",
+    "sha256": "d2bb45b71fddb3f60b20b5cbeaa2f34847bd647df1d8b822e3a9e9e1ff72576f"
+  },
+  {
+    "number": 273,
+    "id": "high-mining",
+    "word": "mining",
+    "meaning": "采矿；采矿业",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-mining.webp",
+    "sha256": "c32fedbf46b99f09fbcbbc8399c342f84dbc13adb9be6f4fadbbd937db4c4082"
+  },
+  {
+    "number": 274,
+    "id": "high-minority",
+    "word": "minority",
+    "meaning": "少数民族；少数派；少数人",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-minority.webp",
+    "sha256": "7f78799955280486aed853176d88eec2ae2b18fa929333ed917fe0789c54a3c7"
+  },
+  {
+    "number": 275,
+    "id": "high-missile",
+    "word": "missile",
+    "meaning": "导弹",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-missile.webp",
+    "sha256": "c9f82b61d108f7a53b7ba93dcb611f7f9e6a65285fc2c2a9a3b603541e47c354"
+  },
+  {
+    "number": 276,
+    "id": "high-mission",
+    "word": "mission",
+    "meaning": "传教（区）；任务；使命",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-mission.webp",
+    "sha256": "79390f6c4e712c1968196a1e40fa940a8c8af1b341c38c15e42bbc59c35175a4"
+  },
+  {
+    "number": 277,
+    "id": "high-misty",
+    "word": "misty",
+    "meaning": "多雾的；模糊的",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-misty.webp",
+    "sha256": "5845f3a894b20f43306d4a83a447aae8b24cde03aad442c846ef9400fd952241"
+  },
+  {
+    "number": 278,
+    "id": "high-mockingbird",
+    "word": "mockingbird",
+    "meaning": "嘲鸫（美洲鸣禽，能模仿别种鸟的鸣叫",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-mockingbird.webp",
+    "sha256": "78736393dc48b0eafa2b95ed43d75392b204614c4ab29489c9c3f413bb30b8a6"
+  },
+  {
+    "number": 279,
+    "id": "high-moderation",
+    "word": "moderation",
+    "meaning": "适度；合理",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-moderation.webp",
+    "sha256": "2aee35c076855f038186c468d8e426604a8f0019319fbb0e80d8a70a4abb0b3f"
+  },
+  {
+    "number": 280,
+    "id": "high-mongolian",
+    "word": "Mongolian",
+    "meaning": "n.&adj.蒙古(人/语)(的)",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-mongolian.webp",
+    "sha256": "2e892f8dcbad0a1458a3c372b9a7f6b71e2c8b4da3bd18d5ec8cfc0d13294bc6"
+  }
+]
