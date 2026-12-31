@@ -2788,5 +2788,176 @@
     "status": "已生成并初检，待用户验收",
     "image": "high-passive.webp",
     "sha256": "defee0c7b38d38ea38dbff620ac938b9a3d145e67586172cd900c84b7df2a82f"
+  },
+  {
+    "number": 311,
+    "id": "high-patience",
+    "word": "patience",
+    "meaning": "耐心；忍耐力；毅力",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-patience.webp",
+    "sha256": "b38979658ef6b19e7072924dab7fcdeda8baeacbceb006099bcdc0c8e910e7c5"
+  },
+  {
+    "number": 312,
+    "id": "high-peculiarity",
+    "word": "peculiarity",
+    "meaning": "个性；特点；怪异的性质",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-peculiarity.webp",
+    "sha256": "f5959649f72687f903bec3fa72f48f89453e93a8844cc019a5d6119ecfc670f2"
+  },
+  {
+    "number": 313,
+    "id": "high-penicillin",
+    "word": "penicillin",
+    "meaning": "青霉素；盘尼西林",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-penicillin.webp",
+    "sha256": "83c1fcd95a45e81428c072acb78601873f0d03e61bcbf7c2686b1079689a2f8f"
+  },
+  {
+    "number": 314,
+    "id": "high-peppercorn",
+    "word": "peppercorn",
+    "meaning": "胡椒粒",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-peppercorn.webp",
+    "sha256": "44a71ec2ef3451917bee6bc8058cc2cff5ffab2b04455ae2805cf9bb95c81610"
+  },
+  {
+    "number": 315,
+    "id": "high-perceive",
+    "word": "perceive",
+    "meaning": "察觉；看待；理解",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-perceive.webp",
+    "sha256": "947a771df88a8c296d2e558b8535ac4a786d5f543f92ab1af4f1bfbd1e56b57e"
+  },
+  {
+    "number": 316,
+    "id": "high-perseverance",
+    "word": "perseverance",
+    "meaning": "毅力；韧性；不屈不挠的精神",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-perseverance.webp",
+    "sha256": "81bf24dc3898bbe540dace471ead3668362430d36a12f456be0ec59527126e22"
+  },
+  {
+    "number": 317,
+    "id": "high-persevere",
+    "word": "persevere",
+    "meaning": "坚持；孜孜以求",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-persevere.webp",
+    "sha256": "c9f70e234bb87c0a34078b61bb6f76cf9399a8b8952e0e06dec0d1929aa1ba0c"
+  },
+  {
+    "number": 318,
+    "id": "high-personification",
+    "word": "personification",
+    "meaning": "拟人；人格化；化身",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-personification.webp",
+    "sha256": "92c3fc8820e4f1654fecf8740a48e0055d1e31800959670c596947146521d1ea"
+  },
+  {
+    "number": 319,
+    "id": "high-peru",
+    "word": "Peru",
+    "meaning": "秘鲁(国家名)",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-peru.webp",
+    "sha256": "17f350a0275f137a29cae566dcaebd7ba584a8c4ed4c74faa77fa8144c6f47a2"
+  },
+  {
+    "number": 320,
+    "id": "high-phenomenon",
+    "word": "phenomenon",
+    "meaning": "教材词汇",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-phenomenon.webp",
+    "sha256": "3fd0687fe4527c3ee24667ffa730f9505fc6adbc640ac6f63e8beccb8c2be2ee"
+  },
+  {
+    "number": 321,
+    "id": "high-photoelectric",
+    "word": "photoelectric",
+    "meaning": "光电的",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-photoelectric.webp",
+    "sha256": "bf053dc94132e35ef984abb2dc0206ec8c472737ab13c69accb4a86daa29f7ee"
+  },
+  {
+    "number": 322,
+    "id": "high-photographer",
+    "word": "photographer",
+    "meaning": "摄影师；拍照者",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-photographer.webp",
+    "sha256": "cd090fa92856a39a4e048741bff1ce22bde76712c18bac38c8110e19e23386a8"
+  },
+  {
+    "number": 323,
+    "id": "high-physiology",
+    "word": "physiology",
+    "meaning": "生理学；生理机能",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-physiology.webp",
+    "sha256": "2dc496823f4deee794f8d278a110ed274e3c56de279d6d50249726b497aad5bb"
+  },
+  {
+    "number": 324,
+    "id": "high-picasso",
+    "word": "Picasso",
+    "meaning": "毕加索(西班牙)",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-picasso.webp",
+    "sha256": "3df8312227c61274d1603ac6033d9636138259a0e9106d2b37727d84a583cf7c"
+  },
+  {
+    "number": 325,
+    "id": "high-pollinate",
+    "word": "pollinate",
+    "meaning": "授粉；传粉",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-pollinate.webp",
+    "sha256": "63e4f34d938334f4c11c2fa51b80e83948d44fae951fcc1a3d67dde41c31da8f"
+  },
+  {
+    "number": 326,
+    "id": "high-pose",
+    "word": "pose",
+    "meaning": "故作姿态；（为画像、拍照等摆的）姿势；摆好姿势版；造成（威胁、问题等",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-pose.webp",
+    "sha256": "81dd36915d171444f3781fbc980cd47b9b215c1ab93e0937a74020a18b055186"
+  },
+  {
+    "number": 327,
+    "id": "high-possession",
+    "word": "possession",
+    "meaning": "个人财产；拥有；控制",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-possession.webp",
+    "sha256": "a0ef255cff466c6230893373804f88250b463c4d4d5d5588324ec6ec9dc8849b"
+  },
+  {
+    "number": 328,
+    "id": "high-potential",
+    "word": "potential",
+    "meaning": "可能的；潜在的；潜力；可能性(；编；潜在地；可能地",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-potential.webp",
+    "sha256": "8a70e5bff9b5dda242cc6e062f7c20572b4249f6f1f4dcaeae0e41ea2196a2e9"
+  },
+  {
+    "number": 329,
+    "id": "high-potentially",
+    "word": "potentially",
+    "meaning": "ad.潜在地;可能地",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-potentially.webp",
+    "sha256": "512a8730e647a6b1defe3609f101cb3952224f8f01bca81f5f1e3354cd800413"
   }
 ]
