@@ -18,7 +18,7 @@ export function About() {
           </p>
           <p className="lede">无需注册，学习记录只保存在当前浏览器中。应用代码使用 MIT 许可证，词库内容使用 CC BY 4.0 许可证。</p>
           <div className="about-actions">
-            <a className="btn btn-ghost" href={`${BASE}illustrations/`}>浏览水彩词汇图册（329 张）</a>
+            <a className="btn btn-ghost" href={`${BASE}illustrations/`}>浏览水彩词汇图册（350 张）</a>
             <a className="btn btn-primary" href={REPO_URL} target="_blank" rel="noreferrer">
               <Github size={18} /> 查看词光原版项目
             </a>

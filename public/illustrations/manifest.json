@@ -2959,5 +2959,194 @@
     "status": "已生成并初检，待用户验收",
     "image": "high-potentially.webp",
     "sha256": "512a8730e647a6b1defe3609f101cb3952224f8f01bca81f5f1e3354cd800413"
+  },
+  {
+    "number": 330,
+    "id": "high-pouch",
+    "word": "pouch",
+    "meaning": "n.育儿袋;小袋子;荷包",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-pouch.webp",
+    "sha256": "e75db34ad3793553c177ad3dde98da7aea498b862740ae7b953114c7b3a8c1fa"
+  },
+  {
+    "number": 331,
+    "id": "high-precise",
+    "word": "precise",
+    "meaning": "准确的；精确的",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-precise.webp",
+    "sha256": "ea3de28f73b147766e98b420b732f12465051c936c9415fea0d9685af6d580b4"
+  },
+  {
+    "number": 332,
+    "id": "high-presume",
+    "word": "presume",
+    "meaning": "假设；假定",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-presume.webp",
+    "sha256": "c501dc54270adae9a8d1fb9124656e98c5394ad35289f9550eaf11d166a8b56a"
+  },
+  {
+    "number": 333,
+    "id": "high-princeton",
+    "word": "Princeton",
+    "meaning": "普林斯顿(美国城市)",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-princeton.webp",
+    "sha256": "fa776c8e9e8a42b229c538c8c810c800e37f6b0dce6e6076ea9ac5f2bef4600a"
+  },
+  {
+    "number": 334,
+    "id": "high-prohibition",
+    "word": "prohibition",
+    "meaning": "禁止；阻止；禁令",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-prohibition.webp",
+    "sha256": "b74dd1de36bdbe5dfc4f5da21f8f87bca8aa72c6cb3750fd24d7d7856b3a6b90"
+  },
+  {
+    "number": 335,
+    "id": "high-pudding",
+    "word": "pudding",
+    "meaning": "布丁；（餐末的）甜食",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-pudding.webp",
+    "sha256": "108794389974f4f476d2c12b40ffb64486baee2c621f451374bb8f1b2e1712c8"
+  },
+  {
+    "number": 336,
+    "id": "high-pursue",
+    "word": "pursue",
+    "meaning": "追求；致力于",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-pursue.webp",
+    "sha256": "a2cd212346dbe8d6382028a2f7f79901c8e7cb98f513fb50351f8b36a5955447"
+  },
+  {
+    "number": 337,
+    "id": "high-quit",
+    "word": "quit",
+    "meaning": "停止：戒掉；离开（工作职位、学校等",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-quit.webp",
+    "sha256": "c89d44939015c5f969f205dc7d7d0371760789f821572da4ef6106be948205e9"
+  },
+  {
+    "number": 338,
+    "id": "high-racial",
+    "word": "racial",
+    "meaning": "种族的；人种的",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-racial.webp",
+    "sha256": "6da65fe8f0a621ae3c9fe7131942135a188a2c076c3df2d676fde756f2655129"
+  },
+  {
+    "number": 339,
+    "id": "high-raphael",
+    "word": "Raphael",
+    "meaning": "拉斐尔(意)",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-raphael.webp",
+    "sha256": "3919f0f48d8d1aca19e75b8d2010ce3353e8abf2a7d71532ba5027c9e8278517"
+  },
+  {
+    "number": 340,
+    "id": "high-reaction",
+    "word": "reaction",
+    "meaning": "n.反应;回血",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-reaction.webp",
+    "sha256": "9671835ca87dd98cc9a530f50067dc5c65d45bc020b6c525bbb677ba22d3946b"
+  },
+  {
+    "number": 341,
+    "id": "high-realism",
+    "word": "realism",
+    "meaning": "n.逼真;现实主义;务实作风",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-realism.webp",
+    "sha256": "faf4cd568eb7507c06b80dd064df3480528ba350f862eb723b85880b3c12b7b9"
+  },
+  {
+    "number": 342,
+    "id": "high-realist",
+    "word": "realist",
+    "meaning": "现实主义艺术家（或作家等）；现实主义者",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-realist.webp",
+    "sha256": "11e1a2c21565073fa96ce0eef3c83df7ef92dc2a591995f15c8e499ada4caced"
+  },
+  {
+    "number": 343,
+    "id": "high-reflect",
+    "word": "reflect",
+    "meaning": "显示：反映；反射",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-reflect.webp",
+    "sha256": "04b8f944c43a3159bec7e9360215f2a513b4b3684404b32693ef97a964d68bba"
+  },
+  {
+    "number": 344,
+    "id": "high-reid",
+    "word": "Reid",
+    "meaning": "里德",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-reid.webp",
+    "sha256": "b44cde50efaf009f0f02f2213c9932d204dacd326ae9d6c6d6bc15f6b28ceae5"
+  },
+  {
+    "number": 345,
+    "id": "high-reindeer",
+    "word": "reindeer",
+    "meaning": "驯鹿",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-reindeer.webp",
+    "sha256": "a26234e7ddf54a4f53f0c13786969cf895fd45ca4734b2bd956fa5c84bf06936"
+  },
+  {
+    "number": 346,
+    "id": "high-relativity",
+    "word": "relativity",
+    "meaning": "相对论；相对性",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-relativity.webp",
+    "sha256": "cd7fbb898d9e73cdcc8daf699f29975e8e22aa6afb732ff71eba1288dde38042"
+  },
+  {
+    "number": 347,
+    "id": "high-relic",
+    "word": "relic",
+    "meaning": "遗物；遗迹",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-relic.webp",
+    "sha256": "67aa5b72d1b38e1b99308f56e69341ed27c4f6ffda83190d3f4fc0da05beeab9"
+  },
+  {
+    "number": 348,
+    "id": "high-religious",
+    "word": "religious",
+    "meaning": "宗教的；笃信宗教的",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-religious.webp",
+    "sha256": "206077964b49e978e9460486406ad1909096305529ee2cc5dc96c7b484eca72a"
+  },
+  {
+    "number": 349,
+    "id": "high-rembrandt",
+    "word": "Rembrandt",
+    "meaning": "伦勃朗(荷兰)",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-rembrandt.webp",
+    "sha256": "e398dbfc40cc4fcc6919ca99d98c6caf5eee541f2d97a5471c5242863ef930ae"
+  },
+  {
+    "number": 350,
+    "id": "high-renoir",
+    "word": "Renoir",
+    "meaning": "雷诺阿(法国印象派画家)",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-renoir.webp",
+    "sha256": "4655e08372b1ee220a8b1182c95f55e3bf80f551300d9f4265cbacc2813381d2"
   }
 ]
