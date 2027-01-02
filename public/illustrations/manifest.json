@@ -3148,5 +3148,185 @@
     "status": "已生成并初检，待用户验收",
     "image": "high-renoir.webp",
     "sha256": "4655e08372b1ee220a8b1182c95f55e3bf80f551300d9f4265cbacc2813381d2"
+  },
+  {
+    "number": 351,
+    "id": "high-resistance",
+    "word": "resistance",
+    "meaning": "抵制；反对；抗拒",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-resistance.webp",
+    "sha256": "1de8456da536f229eef8f4e17c739499692afdc537288a42f16fa71783d11fd0"
+  },
+  {
+    "number": 352,
+    "id": "high-resolution",
+    "word": "resolution",
+    "meaning": "决议；解决；坚定",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-resolution.webp",
+    "sha256": "207b827d3cf053226cee7d3028dfc9f74733473337f16852fac0894b7ad61d59"
+  },
+  {
+    "number": 353,
+    "id": "high-respectively",
+    "word": "respectively",
+    "meaning": "分别；各自；依次为版",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-respectively.webp",
+    "sha256": "b8caedf85384eb490b2350290770858bacc66fe78003f077a1bb96cea7cd89db"
+  },
+  {
+    "number": 354,
+    "id": "high-reveal",
+    "word": "reveal",
+    "meaning": "揭示；显示；露出",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-reveal.webp",
+    "sha256": "23c584ac231d8d933076e7bd81bdc832b53865153ee9651388841c1971353dfe"
+  },
+  {
+    "number": 355,
+    "id": "high-revolve",
+    "word": "revolve",
+    "meaning": "旋转；环绕；转动",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-revolve.webp",
+    "sha256": "71d4d0d1d4d0766847f8ff926da1d5c7a7261634de64a0138abb6a808d48f2b2"
+  },
+  {
+    "number": 356,
+    "id": "high-rhetorical",
+    "word": "rhetorical",
+    "meaning": "修辞的",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-rhetorical.webp",
+    "sha256": "9237f18e269f3536505235b2e57dd0086efb94a6785323fbdcd75379eb3df63e"
+  },
+  {
+    "number": 357,
+    "id": "high-rhyme",
+    "word": "rhyme",
+    "meaning": "押韵词；押韵的短诗；使）押韵",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-rhyme.webp",
+    "sha256": "be17895f03e93cafd93d44147d27d899cf5aeef8d4f233884b88d519ce04ddd7"
+  },
+  {
+    "number": 358,
+    "id": "high-rhythm",
+    "word": "rhythm",
+    "meaning": "节奏；韵律；规律(；罗伯特·布朗宁（英国诗人",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-rhythm.webp",
+    "sha256": "5419c6c8f1d9c0b1b6b564db6f24fdc9b62824b6d9409035b919b1312487c0d3"
+  },
+  {
+    "number": 359,
+    "id": "high-rigid",
+    "word": "rigid",
+    "meaning": "死板的；固执的",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-rigid.webp",
+    "sha256": "ae5cd79bb85973a65b4b12d6fb72631bcba71ea89597e66fac0ddeeb664ca4e4"
+  },
+  {
+    "number": 360,
+    "id": "high-rio",
+    "word": "Rio",
+    "meaning": "里约热内卢(巴西城市)",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-rio.webp",
+    "sha256": "8189f06bf0e97774514646fbdab23c7c0c2f21a2ffc7609dd9bbfdc869882e00"
+  },
+  {
+    "number": 361,
+    "id": "high-robe",
+    "word": "robe",
+    "meaning": "袍服；礼袍",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-robe.webp",
+    "sha256": "7e5dd17c837b5658c4d1fc71da34e40d7c5157be0d7db301caeb45c50f6e174a"
+  },
+  {
+    "number": 362,
+    "id": "high-roderick",
+    "word": "Roderick",
+    "meaning": "罗德里克",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-roderick.webp",
+    "sha256": "af96ee2dd3b0ff6948f6301ab96e7cd8a9a633a5cf1573ebd9b4599a4344559b"
+  },
+  {
+    "number": 363,
+    "id": "high-roman",
+    "word": "Roman",
+    "meaning": "adj.&n.古罗马(人)(的)",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-roman.webp",
+    "sha256": "8ca484ca372d545453a270a6f315ef2ad4d7a5c147b20b4e303e99d5fd4ad745"
+  },
+  {
+    "number": 364,
+    "id": "high-rumour",
+    "word": "rumour",
+    "meaning": "谣言；传闻",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-rumour.webp",
+    "sha256": "6c96be7523e3868f8360acba6162cdee6c2ff4cd002cf3e3e38b8a4457b665e1"
+  },
+  {
+    "number": 365,
+    "id": "high-saleswoman",
+    "word": "saleswoman",
+    "meaning": "女售货员；女推销员",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-saleswoman.webp",
+    "sha256": "2a545fe74d79c45ee16804923bef908a5a5c1ac5484244cfec757dab2b935172"
+  },
+  {
+    "number": 366,
+    "id": "high-samba",
+    "word": "samba",
+    "meaning": "桑巴舞；桑巴舞曲",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-samba.webp",
+    "sha256": "5cf7c1439aae65308bc37bd360f225292291d560078e7e758bb93b6e8cec280c"
+  },
+  {
+    "number": 367,
+    "id": "high-sami",
+    "word": "Sami",
+    "meaning": "萨米人(纳维亚北部的拉普人)",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-sami.webp",
+    "sha256": "a4cd2c56b1e02260d3d34c324377ac9f780f143327ca122329b99a02c87b434f"
+  },
+  {
+    "number": 368,
+    "id": "high-sars",
+    "word": "SARS",
+    "meaning": "abbr.严重急性呼吸综合征",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-sars.webp",
+    "sha256": "bf44b629bd7373628bf269a797de763dc3eb28990c4f2fde104f674d705b8751"
+  },
+  {
+    "number": 369,
+    "id": "high-saying",
+    "word": "saying",
+    "meaning": "谚语；格言；警句",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-saying.webp",
+    "sha256": "1bbc59beb6e1bb386fcca7962ac87d99dab191c322c02b275029e8647953d6ba"
+  },
+  {
+    "number": 370,
+    "id": "high-scenario",
+    "word": "scenario",
+    "meaning": "n.设想;方案;预测",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-scenario.webp",
+    "sha256": "37a0119620b53d0ed9c0c566d7974dbf9992778c27f7ca254751305a946dd5e2"
   }
 ]
