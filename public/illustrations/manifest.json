@@ -3328,5 +3328,95 @@
     "status": "已生成并初检，待用户验收",
     "image": "high-scenario.webp",
     "sha256": "37a0119620b53d0ed9c0c566d7974dbf9992778c27f7ca254751305a946dd5e2"
+  },
+  {
+    "number": 371,
+    "id": "high-sculptor",
+    "word": "sculptor",
+    "meaning": "雕刻家；雕塑家",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-sculptor.webp",
+    "sha256": "6d2b6eb8acc0b87ed3444bcb65b1c7579170f3a61f43184d148d5df4f3501254"
+  },
+  {
+    "number": 372,
+    "id": "high-seize",
+    "word": "seize",
+    "meaning": "抓住；夺取；控制",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-seize.webp",
+    "sha256": "94abcf1572842774566c4ff739a2d44063deaeedc5e0991190899ddd787c51df"
+  },
+  {
+    "number": 373,
+    "id": "high-sensor",
+    "word": "sensor",
+    "meaning": "传感器；敏感元件(；出发；启程；（怀着目标）开始工作",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-sensor.webp",
+    "sha256": "19a0f3eae9049e169c0a10f3038f19774b2e6f31490cc39230402eab6b34370b"
+  },
+  {
+    "number": 374,
+    "id": "high-sensory",
+    "word": "sensory",
+    "meaning": "感觉的；感官的；安装好（沒备或机器",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-sensory.webp",
+    "sha256": "7cd02e6dc0b0935d331eb1f01772c02f4d3f1b674ed4d6192b00df7935b0b2a3"
+  },
+  {
+    "number": 375,
+    "id": "high-seoul",
+    "word": "Seoul",
+    "meaning": "首尔(韩国首都)",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-seoul.webp",
+    "sha256": "37f84642741713f181b82a6bbb6c94c6044f04d4817c3af8350f4b808403e320"
+  },
+  {
+    "number": 376,
+    "id": "high-settle",
+    "word": "settle",
+    "meaning": "vt.&vi.定居;结束(争论)",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-settle.webp",
+    "sha256": "1cf83772d9348a927c69eae20f92ae646d0578b5d5f3bbd6c75575f1733e3a46"
+  },
+  {
+    "number": 377,
+    "id": "high-shakespeare",
+    "word": "Shakespeare",
+    "meaning": "莎士比亚(英)",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-shakespeare.webp",
+    "sha256": "3347aa90be133a8491ce501939c1974bbccd951124ded9631de5984af2f0fbe2"
+  },
+  {
+    "number": 378,
+    "id": "high-siberian",
+    "word": "Siberian",
+    "meaning": "a.&n.西伯利亚(人)(的)",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-siberian.webp",
+    "sha256": "6d83eed22ce20e7e967385ea124e2da6434db3604586ea1411b1442931b8a713"
+  },
+  {
+    "number": 379,
+    "id": "high-simile",
+    "word": "simile",
+    "meaning": "n.明喻",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-simile.webp",
+    "sha256": "b2bf0731220ef3b290a621dd0c3bee7a0ba9b523ba54365f7f9df0ec1fe81bcc"
+  },
+  {
+    "number": 380,
+    "id": "high-slump",
+    "word": "slump",
+    "meaning": "vi.垂头弯腰地走(或坐等)",
+    "status": "已生成并初检，待用户验收",
+    "image": "high-slump.webp",
+    "sha256": "dae9a74da930cf3bb41cd8fa819edfb120eb13a679e1fee0a48c58b3069122ae"
   }
 ]
